@@ -69,8 +69,9 @@ def comparison_column(directory, manifest):
                 st.write(status["status"])
 
 
-st.set_page_config(page_title="NYU Campus Delivery Robots", layout="wide")
-st.title("NYU Campus Delivery Robots")
+st.set_page_config(page_title="Group 2", layout="wide")
+st.title("Group 2")
+st.caption("NYU Campus Delivery Robots")
 mode = st.radio("Replay source", (
     "Official Frozen v0.4.3 Run", "Historical v0.4–v0.4.3 Retest Evidence", "Saved OpenAI Runtime Runs",
 ), horizontal=True)
