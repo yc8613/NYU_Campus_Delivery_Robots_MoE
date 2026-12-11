@@ -34,3 +34,5 @@ python -m moe_runtime run --case T01_baseline --mode replay --run-dir runs/<run-
 ```
 
 Replace the placeholders before running. T02 and T03 are available as `T02_queue` and `T03_authorization`. Use the same evidence packet and cutoff for the scenario series. The offline test protocol, replay workflow and approval status are recorded in [docs](docs/TEST_PROTOCOL.md).
+
+For the three-case series, see the [authorized execution runbook](docs/LIVE_EXECUTION_RUNBOOK.md) and [evidence packet template](docs/EVIDENCE_PACKET_TEMPLATE.md). The dashboard can compare saved T01 and T02 outputs. Structured management recommendations and the application-owned authorization boundary are documented in the [validation review](docs/SYNTHESIS_VALIDATION_REVIEW.md).

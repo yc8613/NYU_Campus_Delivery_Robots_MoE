@@ -53,7 +53,9 @@ def main():
     validate = commands.add_parser("validate")
     validate.add_argument("--run-dir", type=Path, required=True)
     args = parser.parse_args()
-    if args.dry_run and args.command is None:
+    if args.dry_run and args.command is not None:
+        parser.error("--dry-run cannot be combined with another command")
+    if args.dry_run:
         print(f"Verified 21 prompts: {dry_run(args.output_root)}")
     elif args.command == "validate":
         manifest = validate_run(args.run_dir)
