@@ -15,7 +15,7 @@ Group 2 evaluated whether NYU should pilot autonomous ground delivery of pre-ord
 | Specialist validation | All 14 passed the course structural and exact metadata checks |
 | Management records | Two model syntheses and two independently computed decision gates |
 
-Both independent gates defer public-route operation pending verification and human review. The official T02 synthesis adds the explicit dispatch pause if accessible passage cannot be maintained. The archived Landscape specialist still recommends a pilot, making the disagreement visible for review. The snapshot was designated for the formal case and classroom demo. Record collective team confirmations as they are received in the [team freeze confirmation record](docs/TEAM_FREEZE_CONFIRMATION.md).
+Both independent gates defer public-route operation pending verification and human review. The official T02 synthesis adds the explicit dispatch pause if accessible passage cannot be maintained. The archived Landscape specialist still recommends a pilot, making the disagreement visible for review. The team confirmed this snapshot for the formal case and classroom demo. See the [team freeze confirmation record](records/TEAM_FREEZE_CONFIRMATION.md).
 
 ## Classroom replay
 
@@ -49,6 +49,8 @@ The dashboard defaults to **Official Frozen v0.4.3 Run**. Select T01 and T02 to 
 | Frozen core | [Common instructions and input/output schemas](core/) and [core SHA-256 manifest](FROZEN_CORE_SHA256.txt) |
 | Orchestration, rules and UI | [Python runtime and replay loaders](moe_runtime/), `tools/robotics_case_gate.py` inside the archived inference source package, and [Streamlit dashboard](streamlit_app.py) |
 | Testing and corrections | [Case log](records/test_log.csv), [official validation](docs/OFFICIAL_RUN_VALIDATION.md), [historical validation](docs/ARCHIVE_VALIDATION.md) and [offline test results](docs/OFFLINE_RESULTS.md). The historical archive also includes `validation/RETEST_REVIEW.md`. |
+
+See the [Final MoE Integration Record](records/FINAL_MOE_INTEGRATION_RECORD.md) and [Team Contribution Record](records/TEAM_CONTRIBUTION_RECORD.md) for the final workflow, testing history and member contributions.
 
 ### Seven specialist versions
 
