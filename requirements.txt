@@ -1,1 +1,2 @@
-# Standard-library only. No pip install is required for the reference workflow.
+jsonschema==4.25.1
+streamlit==1.52.2
