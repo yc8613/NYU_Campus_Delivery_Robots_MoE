@@ -36,3 +36,9 @@ python -m moe_runtime run --case T01_baseline --mode replay --run-dir runs/<run-
 Replace the placeholders before running. T02 and T03 are available as `T02_queue` and `T03_authorization`. Use the same evidence packet and cutoff for the scenario series. The offline test protocol, replay workflow and approval status are recorded in [docs](docs/TEST_PROTOCOL.md).
 
 For the three-case series, see the [authorized execution runbook](docs/LIVE_EXECUTION_RUNBOOK.md) and [evidence packet template](docs/EVIDENCE_PACKET_TEMPLATE.md). The dashboard can compare saved T01 and T02 outputs. Structured management recommendations and the application-owned authorization boundary are documented in the [validation review](docs/SYNTHESIS_VALIDATION_REVIEW.md).
+
+## Primary classroom demo · v0.4.3 local Qwen archive
+
+Run `python -m moe_runtime.archive_replay` to verify the bundled original ZIP, then run `streamlit run streamlit_app.py`. The dashboard initially opens the verified local Qwen archive, with T01–T03, the T01/T02 comparison and version history. No model service or API key is needed. Team freeze confirmation is pending.
+
+See the [classroom runbook](docs/CLASSROOM_REPLAY_RUNBOOK.md), [validation and compatibility notes](docs/ARCHIVE_VALIDATION.md), and [evidence release manifest](evidence/RELEASE_MANIFEST.json).

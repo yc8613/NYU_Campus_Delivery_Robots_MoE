@@ -6,6 +6,7 @@ import streamlit as st
 
 from jsonschema import ValidationError
 
+from moe_runtime.archive_dashboard import render_archive
 from moe_runtime.runtime import CASES, ROOT, inventory, read_json, validate_run
 
 def saved_live_runs(root):
@@ -68,8 +69,12 @@ def comparison_column(directory, manifest):
                 st.write(status["status"])
 
 
-st.set_page_config(page_title="NYU Campus Delivery Robots")
+st.set_page_config(page_title="NYU Campus Delivery Robots", layout="wide")
 st.title("NYU Campus Delivery Robots")
+mode = st.radio("Replay source", ("Verified local Qwen archive", "Saved OpenAI runtime runs"), horizontal=True)
+if mode == "Verified local Qwen archive":
+    render_archive()
+    st.stop()
 package, agents = inventory()
 st.caption(f"{package['package_version']} · Team confirmation pending")
 case = st.selectbox("Scenario", CASES)

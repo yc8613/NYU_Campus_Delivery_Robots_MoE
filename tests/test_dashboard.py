@@ -23,6 +23,7 @@ class DashboardTests(unittest.TestCase):
 
             with patch.object(Path, "glob", glob):
                 app = AppTest.from_file(str(ROOT / "streamlit_app.py")).run()
+                app.radio[0].set_value("Saved OpenAI runtime runs").run()
                 self.assertFalse(app.exception)
                 self.assertEqual(len([x for x in app.expander if "No replay selected" in x.label]), 7)
                 selectors = [s for s in app.selectbox if s.label != "Scenario"]
