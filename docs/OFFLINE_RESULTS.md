@@ -33,3 +33,9 @@ No model API requests were made during verification or replay.
 ## Official Frozen v0.4.3 integration
 
 The supplied official verifier ran in temporary extraction. All 85 checksums matched before and after, both deterministic gates reproduced byte for byte, and T01/T02 differed only in `additional_context`. The original official and historical archives passed replay verification. The offline suite passed all 17 tests, including the two official Streamlit scenarios and separate historical T03. The frozen core and all 21 original prompts passed regression checks. No model API calls were made.
+
+## Group 2 submission preparation
+
+The submission checkout passed all 17 offline tests, including Streamlit AppTest for both official scenarios, historical T03 and mock exclusion. The frozen core, official archive verifier and historical archive verifier passed. All model outputs in this submission are existing archived records.
+
+The working system ZIP includes the canonical agents, runtime, dashboard, course tools, cases, prompts, test and release records, documentation, and the two original evidence archives. The package uses `requirements.txt` to install dependencies separately. Standalone run manifests leave Git commit and dirty-tree fields unset when checkout metadata is unavailable.

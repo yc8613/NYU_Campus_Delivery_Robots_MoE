@@ -190,12 +190,16 @@ def run(case, parent, call, *, mode, model, packet_id=None, cutoff=None, evidenc
     write_json(directory / "synthesis.json", synthesis)
     snapshot = {str(p.relative_to(directory)): digest(p.read_bytes())
                 for p in sorted(directory.rglob("*")) if p.is_file()}
+    # A portable submission ZIP has no checkout metadata.
+    code_commit = working_tree_dirty = None
+    if (ROOT / ".git").exists():
+        code_commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        working_tree_dirty = bool(subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT))
     write_json(directory / "manifest.json", {
         "format": 2, "mode": mode, "case": case, "candidate_version": package["package_version"],
         "started_at": started, "finished_at": now(), "requested_model": model, "temperature": None,
         "core_check": core, "core_manifest_sha256": digest((ROOT / "FROZEN_CORE_SHA256.txt").read_bytes()),
-        "code_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
-        "working_tree_dirty": bool(subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT)),
+        "code_commit": code_commit, "working_tree_dirty": working_tree_dirty,
         "evidence_packet_id": packet_id, "evidence_cutoff": cutoff, "specialists": results,
         "synthesis_status": synthesis["status"], "files": snapshot,
     })

@@ -1,44 +1,75 @@
-# Sapphire MoE｜NYU campus meal-delivery run candidate
+# NYU Campus Delivery Robots — Seven-Expert MoE Decision Support System
 
-Package version: 0.3-robotics-run-candidate. Upstein to Brittany Hall. This is the manual seven-expert course workflow. Team confirmation and model execution are pending. Historical responses are retained as earlier evidence.
+Group 2 evaluated whether NYU should pilot autonomous ground delivery of pre-ordered weekday lunches from Upstein to an outdoor pickup point at Brittany Hall in Spring 2027. The proposed route and pickup conditions are case assumptions.
 
-1. Review records/ROBOTICS_RUN_PREPARATION.md, the version record and the scope caution. Confirm specialist versions and a common verified evidence packet and cutoff.
-2. Run python3 tools/check_frozen_core.py from the extracted folder. The 21 case-specific prompt packets are in prompts/. Rebuild affected packets with tools/build_prompt.py after changing an input or approved specialist version.
-3. Execute each packet independently using the course workflow. Save the unedited JSON in outputs/ and record case, specialist version, model, run date and evidence packet.
-4. Check each response with python3 tools/validate_response.py <response.json>. Review application scope, sources, authority and general-evidence invariance manually. Check the Adoption response closely for legacy customer-service scope.
-5. For each case, use the exact inputs, all seven valid responses and records/synthesis_prompt.txt to produce a management synthesis. Log the results, failures, corrections and retests in records/test_log.csv.
-6. Freeze once team confirmation and tests are complete. Rerun T01 and T02 for the official case and demo.
+## Official execution status
 
-## Python runtime and classroom demo
+| Item | Official frozen run |
+| --- | --- |
+| Execution snapshot | Sapphire v0.4.3 |
+| Execution date | December 11, 2026 (New York) |
+| Model | Qwen2.5-7B-Instruct-Q4_K_M |
+| Runtime | Local llama.cpp |
+| Cases | T01 clear-pickup baseline and T02 queue contrast |
+| Specialist executions | 14 fresh calls, seven per case, with zero reused retest outputs |
+| Specialist validation | All 14 passed the course structural and exact metadata checks |
+| Management records | Two model syntheses and two independently computed decision gates |
 
-Python 3.11+ required. Install the pinned runtime and dashboard dependencies in a virtual environment.
+Both independent gates defer public-route operation pending verification and human review. The official T02 synthesis adds the explicit dispatch pause if accessible passage cannot be maintained. The archived Landscape specialist still recommends a pilot, making the disagreement visible for review. The snapshot was designated for the formal case and classroom demo. Record collective team confirmations as they are received in the [team freeze confirmation record](docs/TEAM_FREEZE_CONFIRMATION.md).
+
+## Classroom replay
+
+Use Python 3.11 or newer. From the extracted package root or a repository checkout, install the pinned dependencies once.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python tools/check_frozen_core.py
-python -m moe_runtime --dry-run
-python -m unittest discover -s tests -v
-streamlit run streamlit_app.py
 ```
 
-Dry-run verifies the 21 original packets and writes copies to a new directory under `runs/`. It makes zero model requests. The dashboard can inspect the scenarios and canonical specialist versions before live evidence exists.
-
-For an authorized candidate run, export `OPENAI_API_KEY` and `OPENAI_MODEL` in the shell. The example environment file lists variable names. Supply the reviewed UTF-8 evidence packet, its ID and cutoff for each scenario.
+With dependencies installed, verification and replay work offline without a model server or API key.
 
 ```bash
-python -m moe_runtime run --case T01_baseline --mode live --evidence /path/to/evidence.txt --packet-id reviewed-packet --cutoff YYYY-MM-DD
-python -m moe_runtime validate --run-dir runs/<run-id>
-python -m moe_runtime run --case T01_baseline --mode replay --run-dir runs/<run-id>
+python tools/check_frozen_core.py
+python -m moe_runtime.official_replay
+python -m moe_runtime.archive_replay
+python -m unittest discover -s tests -v
+python -m streamlit run streamlit_app.py
 ```
 
-Replace the placeholders before running. T02 and T03 are available as `T02_queue` and `T03_authorization`. Use the same evidence packet and cutoff for the scenario series. The offline test protocol, replay workflow and approval status are recorded in [docs](docs/TEST_PROTOCOL.md).
+The dashboard defaults to **Official Frozen v0.4.3 Run**. Select T01 and T02 to view the original outputs, independent gates, and side-by-side comparison. Switch to **Historical v0.4–v0.4.3 Retest Evidence** for T03 and the failure, correction and retest timeline. **Saved OpenAI Runtime Runs** is a separate development replay mode. [Classroom runbook](docs/CLASSROOM_REPLAY_RUNBOOK.md)
 
-For the three-case series, see the [authorized execution runbook](docs/LIVE_EXECUTION_RUNBOOK.md) and [evidence packet template](docs/EVIDENCE_PACKET_TEMPLATE.md). The dashboard can compare saved T01 and T02 outputs. Structured management recommendations and the application-owned authorization boundary are documented in the [validation review](docs/SYNTHESIS_VALIDATION_REVIEW.md).
+## Submission evidence and system files
 
-## Primary classroom demo · Official Frozen v0.4.3 Run
+| Item | Location and role |
+| --- | --- |
+| Official frozen execution archive | [Official T01/T02 ZIP](evidence/Group2_v0.4.3_Frozen_T01_T02_Official_Run.zip), with `RUN_RECORD.json`, freeze designation, exact requests, raw responses, syntheses, case gates and source package |
+| Historical testing archive | [Historical T01/T02/T03 ZIP](evidence/Group2_v0.4.3_T03_T02_T01_Retest_Evidence.zip), with 21 specialist records from 15 v0.4 carry-forwards and six v0.4.3 reruns, three syntheses and three gates |
+| Versions and archive digests | [Evidence release manifest](evidence/RELEASE_MANIFEST.json), repository [development agent manifest](records/manifest.json), and `validation/specialist_versions.json` in the official archive |
+| Frozen core | [Common instructions and input/output schemas](core/) and [core SHA-256 manifest](FROZEN_CORE_SHA256.txt) |
+| Orchestration, rules and UI | [Python runtime and replay loaders](moe_runtime/), `tools/robotics_case_gate.py` inside the archived inference source package, and [Streamlit dashboard](streamlit_app.py) |
+| Testing and corrections | [Case log](records/test_log.csv), [official validation](docs/OFFICIAL_RUN_VALIDATION.md), [historical validation](docs/ARCHIVE_VALIDATION.md) and [offline test results](docs/OFFLINE_RESULTS.md). The historical archive also includes `validation/RETEST_REVIEW.md`. |
 
-Run `python -m moe_runtime.official_replay`, then `streamlit run streamlit_app.py`. The default dashboard opens the user-designated frozen T01/T02 run from December 11, 2026: 14 fresh local Qwen specialist calls, two syntheses and two independent decision gates. No model service or API key is needed for replay.
+### Seven specialist versions
 
-The historical archive retains the v0.4–v0.4.3 test history and T03 regulatory stress case. The OpenAI runtime replay is also available as its own mode. See the [classroom runbook](docs/CLASSROOM_REPLAY_RUNBOOK.md), [official validation](docs/OFFICIAL_RUN_VALIDATION.md) and [release manifest](evidence/RELEASE_MANIFEST.json).
+| Specialist | Original v0.3 package | Official v0.4.3 run |
+| --- | --- | --- |
+| Promethean Classification | `0.2-team-approved` | Same |
+| Emerging Technology Evolution | `0.2-provisional-five-candidates-untested` | Same |
+| Organizational Adoption | `0.3-robotics-candidate` | `0.4.3-robotics-retest-candidate` |
+| Diffusion | `0.3-robotics-candidate` | Same |
+| Adoption | `1.1-team-approved` | `0.4.3-robotics-retest-candidate` |
+| Emerging Technology Landscape | `Group2-v0.1-team-approved` | Same |
+| Disruption | `0.1-team-provisional` | Same |
+
+The official archive preserves the exact inference source, including the two revised specialist versions. Version labels reflect their original metadata. The team's confirmation record governs approval of the submission snapshot.
+
+## Known limitations and human review
+
+NYU operating authorization, route measurements, staffing, demand and costs are unverified. Labor savings and shorter wait times are hypotheses. Some market maturity and feasibility claims in the model text exceed the supplied evidence. The rule-based gates and structural tests help reviewers assess the proposal. An accountable human must verify permission and readiness before reconsidering real field operation.
+
+## Historical development workflow
+
+The original v0.3 package in `agents/`, `core/`, `cases/`, `prompts/` and `tools/` preserves the manual seven-expert course workflow. Its earlier version notes and readiness instructions describe that development period. The official v0.4.3 results are complete and use the source snapshot inside the official evidence archive.
+
+For that earlier workflow, [run preparation](records/ROBOTICS_RUN_PREPARATION.md) records the original case expectations. `tools/build_prompt.py` rebuilds packets and `tools/validate_response.py` checks their JSON responses. `python -m moe_runtime --dry-run` verifies the 21 original packets without any model request. The [development CLI runbook](docs/LIVE_EXECUTION_RUNBOOK.md) and [evidence packet template](docs/EVIDENCE_PACKET_TEMPLATE.md) remain available for separately authorized development runs.
