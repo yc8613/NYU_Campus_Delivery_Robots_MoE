@@ -1,0 +1,19 @@
+$ python tools/check_frozen_core.py
+FROZEN CORE INTACT
+exit=0
+
+$ python tools/validate_response.py agents/team_adoption_agent/responses/T01_raw.json
+VALIDATION PASSED
+exit=0
+
+$ python tools/validate_response.py agents/team_adoption_agent/responses/T02_raw.json
+VALIDATION PASSED
+exit=0
+
+$ python tools/validate_response.py agents/team_adoption_agent/responses/T03_raw.json
+VALIDATION PASSED
+exit=0
+
+$ python tools/validate_response.py agents/team_adoption_agent/responses/T04_raw.json
+VALIDATION PASSED
+exit=0

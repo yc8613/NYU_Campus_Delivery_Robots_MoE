@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Generative AI with retrieval-assisted drafting (not autonomous execution)",
+  "intended_application": "Draft routine order-status and return-policy customer-service replies; trained staff must approve every outbound reply; no autonomous refunds or policy exceptions",
+  "industry_sector": "Retail e-commerce",
+  "business_need": "Reduce drafting effort without sacrificing accuracy, privacy or customer trust",
+  "users_stakeholders": "Customer service agents, supervisors, operations lead, IT/security, customers",
+  "management_question": "What implementation stage is organizationally supportable, which gaps block advancement, and what evidence/actions/owners are required?",
+  "time_horizon": "Next 90 days",
+  "risk_consequence_context": "Incorrect return eligibility, misleading order information, exposure of customer data, delayed escalation; outbound communications require human approval",
+  "organization": "Retailer C (hypothetical mid-sized online retailer)",
+  "adoption_posture": "Seeking live pilot authorization",
+  "capabilities_constraints": "Trained reviewers, approved read-only CRM access, and funded pilot exist. Identity of production operations owner, incident stop authority, and after-hours escalation coverage are not supplied; no assertion is made that these are absent.",
+  "additional_context": "Deliberate missing-information test: unknown must not be converted into a proven gap or approval."
+}

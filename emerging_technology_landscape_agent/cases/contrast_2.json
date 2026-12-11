@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Agentic AI (LLM-enabled multi-step software agents)",
+  "time_horizon": "Next 12 months (assessment as of 2026-11-22)",
+  "intended_application": "Human-reviewed AI customer-service drafting, ticket triage and knowledge retrieval; no autonomous refunds or account changes",
+  "organization": "Illustrative small online-only retailer with limited technical staffing",
+  "industry_sector": "Retail / e-commerce customer support, United States",
+  "business_need": "Improve first-response speed and consistency without degrading resolution quality or customer trust",
+  "users_stakeholders": "Customers, support agents, supervisors, IT/security, privacy, operations",
+  "adoption_posture": "Conservative / budget-constrained",
+  "capabilities_constraints": "No dedicated AI engineering team; SaaS helpdesk and basic FAQ; limited integration budget; mandatory human review",
+  "risk_consequence_context": "Incorrect answers, privacy exposure, escalation failure, poor customer experience and brand damage; most draft errors reversible with human review",
+  "management_question": "Should a small retailer choose conventional helpdesk automation rather than a custom Agentic AI pilot over 12 months?",
+  "additional_context": "Optional second contrast: same technology and sector, different capability and budget."
+}

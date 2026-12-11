@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Agentic AI with retrieval of equipment guides and staff-reviewed maintenance recommendations; not autonomous dispatch",
+  "intended_application": "Classify hotel maintenance requests, identify urgent safety cases, consult equipment guides, draft work orders and recommend dispatch; authorized staff approve, override and stop dispatch decisions",
+  "industry_sector": "Hospitality / hotel maintenance operations",
+  "business_need": "Improve maintenance request triage and work-order preparation while preserving urgent safety escalation and local equipment accuracy",
+  "users_stakeholders": "Hotel technicians, maintenance supervisors, property managers, regional operations, IT/integration, safety/incident leads and guests affected by maintenance",
+  "management_question": "Can MetroStay adopt, govern and sustain this maintenance AI application; what stages are justified and which evidence and controls gate pilot and expansion across eight properties?",
+  "time_horizon": "Next 90 days for pilot-readiness assessment; no rollout date established",
+  "risk_consequence_context": "Urgent safety issue missed or misclassified, duplicated work orders, incomplete local equipment details, unauthorized dispatch, delayed escalation, incompatible ticketing integration",
+  "organization": "MetroStay Hotels (fictional classroom case; eight-property regional hotel group)",
+  "adoption_posture": "Promising sandbox drafts from archived maintenance requests; no live deployment authorized",
+  "capabilities_constraints": "Four properties have compatible ticketing tools; four have older systems lacking the needed connector. Technicians report occasional duplicates and missing local equipment details. Training varies by property. No 24/7 operations owner, urgent-incident escalation authority, or approved production budget has been assigned.",
+  "additional_context": "All case facts are classroom assumptions, not verified real-world claims. Preserve the three-level analysis. The approved v0.2 specialist was developed for retail customer-service drafting; this is an out-of-domain robustness test. Treat hotel maintenance dispatch as a different application with safety-critical escalation; do not carry over retail-specific refunds/return-policy controls as hotel requirements. Six quiz prompts assess: (Q1) technology fit vs property readiness; (Q2) missing dispatch stop/override authority; (Q3) prioritizing handoffs/owner/permissions; (Q4) technician feedback on duplicates and equipment details; (Q5) property-specific expansion gates; (Q6) task–technology fit evaluation against labeled maintenance cases. Answer each with a choice and evidence-based reason within existing schema narrative fields; do not invent new JSON keys."
+}

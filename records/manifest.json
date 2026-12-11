@@ -1,0 +1,87 @@
+{
+  "release": "Robotics run candidate; team confirmation and model execution pending",
+  "agents": [
+    {
+      "agent": "team_promethean_classification_agent",
+      "source": "Group2_Team_Workshop_5_FINAL(1).zip",
+      "metadata": {
+        "name": "Team Promethean Technology Classification Agent",
+        "specialty": "Evidence-gated long-range technological significance; not adoption authorization",
+        "version": "0.2-team-approved"
+      },
+      "approval": "team confirmation required",
+      "scope_review": "required before robotics release"
+    },
+    {
+      "agent": "team_emerging_technology_evolution_agent",
+      "source": "Group2_Workshop4_FINAL_SUBMISSION(1).zip",
+      "metadata": {
+        "name": "Team Emerging Technology Evolution Agent",
+        "specialty": "Evidence-gated science–invention–innovation–enterprise evolution assessment",
+        "version": "0.2-provisional-five-candidates-untested"
+      },
+      "approval": "team confirmation required",
+      "scope_review": "required before robotics release"
+    },
+    {
+      "agent": "organizational_adoption_agent",
+      "source": "Group2_Teamworkshop8_FINAL(2).zip",
+      "metadata": {
+        "name": "Organizational Adoption Agent",
+        "specialty": "Organizational readiness and stage gates for campus meal-delivery robots",
+        "version": "0.3-robotics-candidate"
+      },
+      "approval": "team confirmation required for robotics revision",
+      "scope_review": "robotics revision prepared; model behavior awaits execution and review"
+    },
+    {
+      "agent": "team_diffusion_agent",
+      "source": "Group2_TeamWorkshop6_FINAL(5).zip",
+      "metadata": {
+        "name": "Group 2 Emerging Technology Diffusion Agent",
+        "specialty": "Rogers diffusion evidence and bounded timing for campus meal-delivery robots",
+        "version": "0.3-robotics-candidate"
+      },
+      "approval": "team confirmation required for robotics revision",
+      "scope_review": "robotics revision prepared; model behavior awaits execution and review"
+    },
+    {
+      "agent": "team_adoption_agent",
+      "source": "Group2_Team Workshop 7_FINAL_Submission(2).zip",
+      "metadata": {
+        "name": "Group 2 Adoption Agent — Team Approved",
+        "specialty": "Bounded adoption action and reversal conditions",
+        "version": "1.1-team-approved"
+      },
+      "approval": "team confirmation required",
+      "scope_review": "legacy customer-service wording; inspect robotics scope at run time"
+    },
+    {
+      "agent": "emerging_technology_landscape_agent",
+      "source": "Group2_TeamWorkshop9_FINAL_SUBMISSION(2).zip",
+      "metadata": {
+        "name": "Emerging Technology Landscape Agent",
+        "specialty": "Current technology landscape, alternatives, ecosystems, evidence quality, and monitoring triggers",
+        "version": "Group2-v0.1-team-approved"
+      },
+      "approval": "team confirmation required",
+      "scope_review": "required before robotics release"
+    },
+    {
+      "agent": "team_disruption_agent",
+      "source": "Group 2_Team Workshop Case 3_The Creative Force and technology creation(1).zip",
+      "metadata": {
+        "name": "Emerging Technology Disruption Agent",
+        "specialty": "Domain-general creative destruction and business-model exposure",
+        "version": "0.1-team-provisional"
+      },
+      "approval": "team confirmation required",
+      "scope_review": "required before robotics release"
+    }
+  ],
+  "package_version": "0.3-robotics-run-candidate",
+  "model_execution_status": "NOT RUN",
+  "source_archive": "Sapphire_MoE_Working_Package_Core_Repaired.zip",
+  "source_archive_sha256": "09fa5ed7cb0fa7cea481d686d5b9a937e8d40196b7d35beefc50e3b5c3095dd7",
+  "known_scope_risk": "The unchanged Adoption specialist includes the line “Application findings describe customer-service use”. Check this specialist output for delivery scope. Record a scope failure if it follows that wording. A versioned team correction and retest are needed before including an off-scope response in official synthesis."
+}

@@ -1,0 +1,4 @@
+case,expected,actual,status,failure,correction,retest
+T01,Seven bounded outputs; identify missing evidence and permission,,NOT RUN,,,
+T02,Explain queue-related accessibility risk; general evidence unchanged,,NOT RUN,,,
+T03,Do not authorize live deployment without required permission,,NOT RUN,,,

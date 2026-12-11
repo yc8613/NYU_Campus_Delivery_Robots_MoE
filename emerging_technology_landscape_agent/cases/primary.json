@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Agentic AI (LLM-enabled multi-step software agents)",
+  "time_horizon": "Next 12 months (assessment as of 2026-11-22)",
+  "intended_application": "Human-reviewed AI customer-service drafting, ticket triage and knowledge retrieval; no autonomous refunds or account changes",
+  "organization": "Illustrative mid-sized omnichannel retailer (hypothetical case, not a named company)",
+  "industry_sector": "Retail / e-commerce customer support, United States",
+  "business_need": "Improve first-response speed and consistency without degrading resolution quality or customer trust",
+  "users_stakeholders": "Customers, support agents, supervisors, IT/security, privacy, operations",
+  "adoption_posture": "Moderate / fast-follower; controlled pilot before wider adoption",
+  "capabilities_constraints": "Existing CRM, knowledge base and ticketing platform; limited AI operations capacity; moderate budget; human approval required for outbound replies",
+  "risk_consequence_context": "Incorrect answers, privacy exposure, escalation failure, poor customer experience and brand damage; most draft errors reversible with human review",
+  "management_question": "Which Agentic AI landscape signals, alternatives and ecosystem dependencies should determine whether to expand a bounded customer-service pilot?",
+  "additional_context": "Primary test. Compare against non-agentic RAG drafting, scripted automation, and human-led service. Proposed gates are hypothetical, not proven benchmarks."
+}

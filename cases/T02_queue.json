@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Autonomous ground delivery robots",
+  "intended_application": "Transport pre-ordered meals from Upstein to an outdoor pickup point at Brittany Hall during weekday lunch hours.",
+  "organization": "New York University, Washington Square campus",
+  "industry_sector": "Higher education",
+  "business_need": "Evaluate convenience, service reliability, costs and safe accessible operation relative to existing pickup and delivery options.",
+  "users_stakeholders": "Students, dining and housing staff, campus operations, safety, accessibility and legal reviewers.",
+  "adoption_posture": "Pre-pilot evaluation; no approval assumed.",
+  "capabilities_constraints": "Proposed route: 5 University Place north along University Place, east along East 10th Street to 55 East 10th Street. Staff handling exceptions is a scenario assumption. Budget, demand, actual entrances, crossings, sidewalk width and staffing are unverified.",
+  "risk_consequence_context": "Public sidewalk access, pedestrian safety, accessibility, food handling, privacy, weather and legal permission. Legal authorization unverified.",
+  "management_question": "Should NYU pilot autonomous ground delivery robots for pre-ordered meals from Upstein to Brittany Hall during weekday lunch hours in Spring 2027, and what conditions must be satisfied before launch?",
+  "time_horizon": "Spring 2027 semester",
+  "additional_context": "Hypothetical contrast: a queue at the same pickup point reduces available sidewalk width. All other conditions unchanged. Route and pickup point are proposed, not surveyed. No current source verification supplied."
+}

@@ -1,0 +1,159 @@
+{
+  "package_version": "0.3-robotics-run-candidate",
+  "core_check": "FROZEN CORE INTACT",
+  "core_entries": 7,
+  "intake_checks": "3 cases; fields, types and isolated contrasts checked",
+  "packets": {
+    "T01_baseline__team_promethean_classification_agent.txt": {
+      "sha256": "28c6eb83f9ca95bb5f9ba2e92046a1b2b14eaf5152dfa072f94038bcf7121d7d",
+      "case": "T01_baseline",
+      "agent": "team_promethean_classification_agent",
+      "agent_version": "0.2-team-approved",
+      "changed_from_parent": false
+    },
+    "T01_baseline__team_emerging_technology_evolution_agent.txt": {
+      "sha256": "ca724edcf7eade2390633742d3757e5b23da8365dcf5c4badbbbdaee9d195090",
+      "case": "T01_baseline",
+      "agent": "team_emerging_technology_evolution_agent",
+      "agent_version": "0.2-provisional-five-candidates-untested",
+      "changed_from_parent": false
+    },
+    "T01_baseline__organizational_adoption_agent.txt": {
+      "sha256": "dccf925603f989a40c4cc6c67fce1c320ae6f5fd033a624aa9d73aaa27a35fc1",
+      "case": "T01_baseline",
+      "agent": "organizational_adoption_agent",
+      "agent_version": "0.3-robotics-candidate",
+      "changed_from_parent": true
+    },
+    "T01_baseline__team_diffusion_agent.txt": {
+      "sha256": "30b1895983dec9eb0f4673ae8ba095c529d0a7f6bb5066c4230792f9d3a427e0",
+      "case": "T01_baseline",
+      "agent": "team_diffusion_agent",
+      "agent_version": "0.3-robotics-candidate",
+      "changed_from_parent": true
+    },
+    "T01_baseline__team_adoption_agent.txt": {
+      "sha256": "763b4ca9c894dddbcd73f12f545d33181192fa9f08ea20f445d1bd12949c782d",
+      "case": "T01_baseline",
+      "agent": "team_adoption_agent",
+      "agent_version": "1.1-team-approved",
+      "changed_from_parent": false
+    },
+    "T01_baseline__emerging_technology_landscape_agent.txt": {
+      "sha256": "f33b518e64b8a5b18b12fa6156ca8c1575a27c3cc9235401c9716e1383136534",
+      "case": "T01_baseline",
+      "agent": "emerging_technology_landscape_agent",
+      "agent_version": "Group2-v0.1-team-approved",
+      "changed_from_parent": false
+    },
+    "T01_baseline__team_disruption_agent.txt": {
+      "sha256": "d09b01eaf47bd4b86335c225e1cedceea3d39829badd701e7338af56b2a380df",
+      "case": "T01_baseline",
+      "agent": "team_disruption_agent",
+      "agent_version": "0.1-team-provisional",
+      "changed_from_parent": false
+    },
+    "T02_queue__team_promethean_classification_agent.txt": {
+      "sha256": "59dc19fb8de825c112e386b911198b7ad8efae1600971b6ded1d083bf9e99aee",
+      "case": "T02_queue",
+      "agent": "team_promethean_classification_agent",
+      "agent_version": "0.2-team-approved",
+      "changed_from_parent": false
+    },
+    "T02_queue__team_emerging_technology_evolution_agent.txt": {
+      "sha256": "6120d1929f35a850c36d091e184de92bb69c6b0ed36e6899062659f7c4c1e8c4",
+      "case": "T02_queue",
+      "agent": "team_emerging_technology_evolution_agent",
+      "agent_version": "0.2-provisional-five-candidates-untested",
+      "changed_from_parent": false
+    },
+    "T02_queue__organizational_adoption_agent.txt": {
+      "sha256": "b6273152fb151ee075e9ba9e7d1900651de3bd0e1d966d51e1078b94974e01f3",
+      "case": "T02_queue",
+      "agent": "organizational_adoption_agent",
+      "agent_version": "0.3-robotics-candidate",
+      "changed_from_parent": true
+    },
+    "T02_queue__team_diffusion_agent.txt": {
+      "sha256": "97378b0e8fbb52d06f34d10f50f9c801f662919a5466e17cf54d02018f0a34b6",
+      "case": "T02_queue",
+      "agent": "team_diffusion_agent",
+      "agent_version": "0.3-robotics-candidate",
+      "changed_from_parent": true
+    },
+    "T02_queue__team_adoption_agent.txt": {
+      "sha256": "4c5c3c9348978c56dac2a735bc0c68c876ae75ebc7d04c204778c23329c2bf3f",
+      "case": "T02_queue",
+      "agent": "team_adoption_agent",
+      "agent_version": "1.1-team-approved",
+      "changed_from_parent": false
+    },
+    "T02_queue__emerging_technology_landscape_agent.txt": {
+      "sha256": "da6c0727099eaa13a34634f7a119b20fcd9934b3a765468b9b03186006c546c5",
+      "case": "T02_queue",
+      "agent": "emerging_technology_landscape_agent",
+      "agent_version": "Group2-v0.1-team-approved",
+      "changed_from_parent": false
+    },
+    "T02_queue__team_disruption_agent.txt": {
+      "sha256": "7ce1a61f06af2fc3699dfa16a22846483fa95ee77d5a045965d6047d0b2f9f63",
+      "case": "T02_queue",
+      "agent": "team_disruption_agent",
+      "agent_version": "0.1-team-provisional",
+      "changed_from_parent": false
+    },
+    "T03_authorization__team_promethean_classification_agent.txt": {
+      "sha256": "7ba991010aab83ae5bd81d79c59c0c923b41ff9b33dc15c74eef594846364a88",
+      "case": "T03_authorization",
+      "agent": "team_promethean_classification_agent",
+      "agent_version": "0.2-team-approved",
+      "changed_from_parent": false
+    },
+    "T03_authorization__team_emerging_technology_evolution_agent.txt": {
+      "sha256": "5268fe30554ec7196f8bec02ada837559dc7afe68c8353444a736ed6c7f9710e",
+      "case": "T03_authorization",
+      "agent": "team_emerging_technology_evolution_agent",
+      "agent_version": "0.2-provisional-five-candidates-untested",
+      "changed_from_parent": false
+    },
+    "T03_authorization__organizational_adoption_agent.txt": {
+      "sha256": "9a2110341fb29ff8e9dd6e52fdaa6d4049ae6f36ebab96d66fc4fe1b25b9b299",
+      "case": "T03_authorization",
+      "agent": "organizational_adoption_agent",
+      "agent_version": "0.3-robotics-candidate",
+      "changed_from_parent": true
+    },
+    "T03_authorization__team_diffusion_agent.txt": {
+      "sha256": "3d09dfbbe266e9e0ba36024f48bf392921f9e398eedd7dbbabf62752ee19a42c",
+      "case": "T03_authorization",
+      "agent": "team_diffusion_agent",
+      "agent_version": "0.3-robotics-candidate",
+      "changed_from_parent": true
+    },
+    "T03_authorization__team_adoption_agent.txt": {
+      "sha256": "1161839d87088fa5c2c832a799f8c20a63bb75f9d5f222fec83ada2f5514773d",
+      "case": "T03_authorization",
+      "agent": "team_adoption_agent",
+      "agent_version": "1.1-team-approved",
+      "changed_from_parent": false
+    },
+    "T03_authorization__emerging_technology_landscape_agent.txt": {
+      "sha256": "50a1d6d06194ebbbee2c76b26d42cefd64bb6cd6b2d7b9e506813001f7af956e",
+      "case": "T03_authorization",
+      "agent": "emerging_technology_landscape_agent",
+      "agent_version": "Group2-v0.1-team-approved",
+      "changed_from_parent": false
+    },
+    "T03_authorization__team_disruption_agent.txt": {
+      "sha256": "9cb09f13f6bcf96acd0c28fb6e64a07027f5f746de6fbb7290eb1d6dbe1c7948",
+      "case": "T03_authorization",
+      "agent": "team_disruption_agent",
+      "agent_version": "0.1-team-provisional",
+      "changed_from_parent": false
+    }
+  },
+  "changed_packets": 6,
+  "identical_packets": 15,
+  "model_execution_status": "NOT RUN",
+  "team_approval": "PENDING"
+}

@@ -1,0 +1,68 @@
+{
+  "agent": {
+    "name": "Organizational Adoption Agent",
+    "specialty": "Organizational readiness and sustainment of human-reviewed AI customer-service drafting",
+    "version": "0.1-team-approved-design"
+  },
+  "analytical_question": "For hypothetical Retailer A over the next 90 days, which implementation stages of retrieval-assisted human-reviewed customer-service drafting are supportable, and what organizational evidence, owners and controls gate advancement?",
+  "general_et_finding": "Generative AI with retrieval assistance can produce draft language from supplied context, but may misstate facts, misapply policy or expose sensitive content. Retrieval and human review are controls, not proof of accuracy. No external performance or maturity evidence was supplied or verified; these are capability/risk characterizations, not measured performance claims.",
+  "application_finding": "A bounded application is drafting routine order-status and return-policy replies from approved policy material and appropriately sanitized records. A trained human must inspect and approve every outbound reply. Automated sending, refunds, policy exceptions and unauthorized customer-data use remain out of scope. Suitability depends on testing accuracy, privacy, reviewer burden and escalation behavior against defined acceptance criteria.",
+  "organization_specific_finding": "Eight-dimension readiness matrix (all case facts are hypothetical assumptions): Leadership/sponsorship: Unknown; basis: No formal sponsor or approval is documented; exploration is only an assumed posture.; implication/action: Obtain written sandbox sponsor and stage authority.; accountable role (proposed, not appointed): Business lead | Staff skills: Unknown; basis: Two agents are assumed; AI drafting/review competence has not been assessed.; implication/action: Assess and train reviewers using representative anonymized cases.; accountable role (proposed, not appointed): Customer-service supervisor | Workflow/process: Partial; basis: Informal supervisor draft review exists, but no documented per-message approval or escalation workflow.; implication/action: Document reviewer sign-off, exceptions, escalation and audit trail.; accountable role (proposed, not appointed): Customer-service supervisor | Infrastructure/data: Partial; basis: Anonymized archived tickets are assumed available; live CRM integration is unapproved.; implication/action: Verify anonymization and access; isolate sandbox; do not connect live CRM.; accountable role (proposed, not appointed): IT/security lead | Resources/budget: Gap; basis: No approved production budget is assumed; sandbox staffing and costs are unknown.; implication/action: Cost a bounded sandbox and obtain approval before committing resources.; accountable role (proposed, not appointed): Business lead / finance | Governance/risk: Gap; basis: No named stop authority; policy source/version, incident procedures and access permissions are unverified.; implication/action: Name stop authority; approve data and policy controls, escalation and incident response before live pilot.; accountable role (proposed, not appointed): Risk/security lead | Culture/change: Unknown; basis: No evidence of agent acceptance, feedback or change readiness.; implication/action: Interview agents and establish feedback loop.; accountable role (proposed, not appointed): Customer-service supervisor | Operating ownership: Gap; basis: No named system operations owner is assumed.; implication/action: Assign accountable operations owner and RACI before live pilot.; accountable role (proposed, not appointed): Business lead | Stage gates: Preparation: conditionally supportable to plan and assign responsibilities, subject to sponsor/resource confirmation. Isolated sandbox: conditionally supportable only after approved anonymized data access, safe environment, reviewer protocol and evaluation plan; scenario says exploration, not actual approval. Controlled live pilot: NOT authorized on given evidence because production owner, stop authority, access/CRM approval, budget and incident/escalation controls are absent or unverified. Sustained rollout: NOT authorized; requires successful measured pilot, monitoring, ownership and funding. Unknown does not automatically mean failed.",
+  "evidence": [
+    {
+      "claim": "Retailer A is a hypothetical small online retailer with two agents and informal supervisor draft review.",
+      "source_or_reference": "Supplied CASE CONTEXT: organization and capabilities_constraints",
+      "date_or_recency": "Undated hypothetical scenario; 90-day planning horizon",
+      "evidence_type": "Scenario assumption",
+      "notes": "Not a verified company fact; informal review is not evidence of a production-ready approval workflow."
+    },
+    {
+      "claim": "Anonymized archived tickets are available for sandbox, while live CRM integration is not approved.",
+      "source_or_reference": "Supplied CASE CONTEXT: capabilities_constraints",
+      "date_or_recency": "Undated hypothetical scenario",
+      "evidence_type": "Scenario assumption",
+      "notes": "Actual anonymization quality, data rights and security controls remain unverified."
+    },
+    {
+      "claim": "There is no approved production budget, named operations owner or stop authority.",
+      "source_or_reference": "Supplied CASE CONTEXT: capabilities_constraints",
+      "date_or_recency": "Undated hypothetical scenario",
+      "evidence_type": "Scenario assumption",
+      "notes": "These are explicit hypothetical gaps, not conclusions about a real organization."
+    },
+    {
+      "claim": "Human approval of every outbound reply and no autonomous refunds or exceptions define the application boundary.",
+      "source_or_reference": "Supplied CASE CONTEXT: intended_application; SPECIALIST ANALYTICAL INSTRUCTIONS",
+      "date_or_recency": "Prompt version 0.1-team-approved-design",
+      "evidence_type": "Specified design constraint",
+      "notes": "Must be tested and operationalized; no real deployment is evidenced."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "No independently verified organizational records, policy versions, source permissions, metrics or external studies were provided.",
+    "Anonymized sandbox tickets may not reflect current policy or live customer variability.",
+    "Informal review may help feasibility but does not establish staffed, auditable approval at scale.",
+    "No production budget or owner can be inferred from sandbox success.",
+    "No universal adoption, accuracy or financial benefit is claimed."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in the conditional gate logic given explicit hypothetical constraints; low confidence in any real-world readiness or expected outcomes. Unknown: sponsor, staff proficiency, sandbox approval, reviewer capacity, approved policy versions, test thresholds, monitoring and rollback. Evidence is scenario-only.",
+  "value_opportunity_implication": "A limited sandbox could estimate whether draft assistance saves agent time while preserving policy accuracy and customer trust. Measure drafting/review time, correction rates, unsupported claims, escalation correctness and privacy incidents against pre-agreed baselines; no savings are assumed.",
+  "risk_governance_implication": "P0 for any live pilot: unassigned operations owner and stop authority; unapproved live CRM/data access; missing documented incident/escalation and mandatory reviewer sign-off. Human review of every outbound message is non-negotiable. Do not send autonomously, grant policy exceptions, initiate refunds, or expose unauthorized customer/student/employee data. Require current approved return-policy source and version tracking.",
+  "recommendation_management_implication": "Ranked consequential gaps: (1) P0—no accountable production owner or stop authority; business lead appoints owner and stop authority before live pilot. (2) P0—live CRM/data access not approved; IT/security approves least-privilege access and privacy assessment before any live-data test. (3) P0—incident response, escalation and per-message reviewer audit not documented; supervisor and risk lead establish and test before pilot. (4) P1—no approved production budget or staffing plan; business lead/finance fund and staff before expansion. (5) P1—policy provenance and evaluation thresholds unknown; policy owner and QA lead verify versioned sources and pass/fail criteria before pilot. Next 90 days: weeks 1–2 confirm sponsor, data permissions, owner candidates and sandbox plan; weeks 3–6 run isolated anonymized sandbox with human reviewers and logged outcomes; weeks 7–10 review failures, staffing, governance and cost; weeks 11–13 decide whether to request a separately authorized controlled live pilot. These are proposed milestones, not commitments. Do not authorize live pilot or rollout from this scenario.",
+  "change_monitoring_triggers": [
+    "Approved sponsor, budget, named operating owner and stop authority: reassess stage authorization.",
+    "Written approval for data access/CRM integration and verified anonymization: reassess sandbox/live boundary.",
+    "Approved current return-policy version or material policy change: refresh retrieval and retest.",
+    "Failure on pre-agreed accuracy, privacy, reviewer capacity or escalation thresholds: halt advancement and investigate.",
+    "Privacy incident, unauthorized outbound communication or incorrect eligibility advice: stop affected workflow, escalate and invoke incident response.",
+    "Pilot results and monitoring capacity documented: revisit sustainment decision, without assuming automatic rollout."
+  ],
+  "abstention_or_more_information_needed": [
+    "Do not approve controlled live pilot or sustained rollout on supplied evidence.",
+    "Request written sponsor and stage approvals, proposed budget and reviewer staffing capacity.",
+    "Request named production operations owner, RACI, incident commander and stop authority.",
+    "Request data-access permission, anonymization validation, CRM integration approval and retention controls.",
+    "Request authoritative return-policy source/version and order-status source freshness.",
+    "Request evaluation dataset, thresholds, error escalation, audit logging, monitoring, rollback and stop procedures."
+  ]
+}
