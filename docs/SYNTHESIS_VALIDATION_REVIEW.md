@@ -1,0 +1,9 @@
+# Validation review following ef59b2c
+
+The original CLI required a nonempty evidence file, identifier and cutoff, but accepted malformed cutoff dates and whitespace IDs. The original synthesis accepted any nonblank text after seven schema-valid outputs. A prompt-level human gate did not constrain the recommendation field or require source attribution. The dashboard compared case assumptions only.
+
+The runtime now validates a structured candidate recommendation, specialist IDs, accessibility and operating-condition entries, and coverage of specialist-reported gaps or absent evidence. It preserves each original position separately so that conflicting views remain available even if the synthesis misses the conflict. The application records the field-operation block and a pending human decision independently of model-generated advice, and rechecks them during run validation. These checks do not verify prose for factual correctness or certify that every disagreement was identified. The dashboard marks advice as requiring human review.
+
+The original Adoption instruction says “Application findings describe customer-service use.” Its later clarifications also refer to customer-visible rollout, customer-facing deployment and review effectiveness. The separate [1.2 candidate](candidates/team_adoption_agent/1.2-robotics-candidate/specialist_instructions.md) translates those distinctions into campus field exposure, off-route operational testing and technical feasibility, preserving the six action labels and the original specialist files. Selection and retest are pending. Current runs still use the canonical manifest.
+
+Format 2 runs use the structured synthesis contract. Format 1 artifacts retain legacy validation and replay; their synthesis is shown as free text. The dashboard only offers directories marked live and checks their saved artifacts when selected.
