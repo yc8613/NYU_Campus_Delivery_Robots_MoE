@@ -29,3 +29,7 @@ At ef59b2c, frozen core verification, all 21 prompt checks, five unit tests, Pyt
 | Regression checks | 21 original prompts reproduced, frozen core intact, Python compilation passed, and protected files match f1a3c9c |
 
 No model API requests were made during verification or replay.
+
+## Official Frozen v0.4.3 integration
+
+The supplied official verifier ran in temporary extraction. All 85 checksums matched before and after, both deterministic gates reproduced byte for byte, and T01/T02 differed only in `additional_context`. The original official and historical archives passed replay verification. The offline suite passed all 17 tests, including the two official Streamlit scenarios and separate historical T03. The frozen core and all 21 original prompts passed regression checks. No model API calls were made.

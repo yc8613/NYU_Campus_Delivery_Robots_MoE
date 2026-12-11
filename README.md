@@ -37,8 +37,8 @@ Replace the placeholders before running. T02 and T03 are available as `T02_queue
 
 For the three-case series, see the [authorized execution runbook](docs/LIVE_EXECUTION_RUNBOOK.md) and [evidence packet template](docs/EVIDENCE_PACKET_TEMPLATE.md). The dashboard can compare saved T01 and T02 outputs. Structured management recommendations and the application-owned authorization boundary are documented in the [validation review](docs/SYNTHESIS_VALIDATION_REVIEW.md).
 
-## Primary classroom demo · v0.4.3 local Qwen archive
+## Primary classroom demo · Official Frozen v0.4.3 Run
 
-Run `python -m moe_runtime.archive_replay` to verify the bundled original ZIP, then run `streamlit run streamlit_app.py`. The dashboard initially opens the verified local Qwen archive, with T01–T03, the T01/T02 comparison and version history. No model service or API key is needed. Team freeze confirmation is pending.
+Run `python -m moe_runtime.official_replay`, then `streamlit run streamlit_app.py`. The default dashboard opens the user-designated frozen T01/T02 run from December 11, 2026: 14 fresh local Qwen specialist calls, two syntheses and two independent decision gates. No model service or API key is needed for replay.
 
-See the [classroom runbook](docs/CLASSROOM_REPLAY_RUNBOOK.md), [validation and compatibility notes](docs/ARCHIVE_VALIDATION.md), and [evidence release manifest](evidence/RELEASE_MANIFEST.json).
+The historical archive retains the v0.4–v0.4.3 test history and T03 regulatory stress case. The OpenAI runtime replay is also available as its own mode. See the [classroom runbook](docs/CLASSROOM_REPLAY_RUNBOOK.md), [official validation](docs/OFFICIAL_RUN_VALIDATION.md) and [release manifest](evidence/RELEASE_MANIFEST.json).

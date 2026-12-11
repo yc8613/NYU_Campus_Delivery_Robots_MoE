@@ -38,19 +38,24 @@ def verify_message(files, key, output_path, label=""):
     return meta, request, output
 
 
-def load_archive(path=None):
-    release = read_json(RELEASE)
-    archive = path if path is not None else RELEASE.parent / release["primary_classroom_evidence"]
+def verified_members(archive, archive_sha256, prefix):
     raw = archive.read_bytes()
-    require(digest(raw) == release["archive_sha256"], "Evidence archive SHA-256 mismatch")
+    require(digest(raw) == archive_sha256, "Evidence archive SHA-256 mismatch")
     with ZipFile(BytesIO(raw)) as bundle:
         names = bundle.namelist()
-        require(len(names) == len(set(names)) and all(n.startswith(PREFIX) for n in names),
+        require(len(names) == len(set(names)) and all(n.startswith(prefix) for n in names),
                 "Unexpected evidence ZIP inventory")
-        files = {name.removeprefix(PREFIX): bundle.read(name) for name in names}
+        files = {name.removeprefix(prefix): bundle.read(name) for name in names}
     hashes = dict(line.split("  ", 1)[::-1] for line in files.pop("SHA256SUMS.txt").decode().splitlines())
     require(hashes == {name: digest(data) for name, data in files.items()}, "Evidence member SHA-256 mismatch")
 
+    return files
+
+
+def load_archive(path=None):
+    release = read_json(RELEASE)["historical_retest"]
+    archive = path if path is not None else RELEASE.parent / release["archive"]
+    files = verified_members(archive, release["archive_sha256"], PREFIX)
     cfg = json.loads(files["validation/run_configuration.json"])
     source = files["source/Sapphire_MoE_Robotics_Run_Package_v0.4.3.zip"]
     v04 = files["source/Sapphire_MoE_Robotics_Run_Package_v0.4.zip"]

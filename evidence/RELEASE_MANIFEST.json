@@ -1,12 +1,19 @@
 {
   "version": "0.4.3",
-  "team_freeze": "pending",
-  "primary_classroom_evidence": "Group2_v0.4.3_T03_T02_T01_Retest_Evidence.zip",
-  "archive_sha256": "75d47b20943d37afad5a11f2f64c32620b7be3e8f33c1a27d30698a8513ed88c",
-  "execution": "archived local Qwen inference through llama.cpp",
-  "specialist_records": 21,
-  "carried_forward_from_v0_4": 15,
-  "rerun_under_v0_4_3": 6,
-  "completed_management_syntheses": 3,
-  "independent_case_gates": 3
+  "primary_classroom_evidence": "Group2_v0.4.3_Frozen_T01_T02_Official_Run.zip",
+  "archive_sha256": "954bd38e1e3095420cfd6726f43b85f953d791fca06465f4617b7fe600dbad97",
+  "execution_record": "RUN_RECORD.json",
+  "freeze_record": "FREEZE_RECORD.json",
+  "historical_retest": {
+    "version": "0.4.3",
+    "team_freeze": "pending",
+    "archive_sha256": "75d47b20943d37afad5a11f2f64c32620b7be3e8f33c1a27d30698a8513ed88c",
+    "execution": "archived local Qwen inference through llama.cpp",
+    "specialist_records": 21,
+    "carried_forward_from_v0_4": 15,
+    "rerun_under_v0_4_3": 6,
+    "completed_management_syntheses": 3,
+    "independent_case_gates": 3,
+    "archive": "Group2_v0.4.3_T03_T02_T01_Retest_Evidence.zip"
+  }
 }

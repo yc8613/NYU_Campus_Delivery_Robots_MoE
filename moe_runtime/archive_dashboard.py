@@ -4,10 +4,11 @@ import streamlit as st
 from jsonschema import ValidationError
 
 from .archive_replay import load_archive
+from .official_replay import OFFICIAL_CASES, PAUSE, load_official
 from .runtime import CASES
 
 
-def comparison(cases):
+def comparison(cases, *, official=False):
     st.subheader("T01 baseline and T02 queue comparison")
     left, right = (cases[name] for name in CASES[:2])
     gates = [item["decision_gate"] for item in (left, right)]
@@ -24,7 +25,7 @@ def comparison(cases):
          "T02": pickups[1]["evidence"]},
         {"Dimension": "Dispatch pause",
          "T01": "Public route on hold; baseline gate adds no queue-specific pause rule.",
-         "T02": pickups[1]["pause_when"] + " The raw synthesis omitted this trigger."},
+         "T02": pickups[1]["pause_when"] + ("" if official else " The raw synthesis omitted this trigger.")},
         {"Dimension": "Authorization", "T01": gates[0]["authorization"]["basis"],
          "T02": gates[1]["authorization"]["basis"]},
         {"Dimension": "Final disposition (independent gate)",
@@ -82,7 +83,21 @@ def render_archive():
              f"{release['completed_management_syntheses']} completed model syntheses and "
              f"{release['independent_case_gates']} independent decision gates.")
     selected = st.selectbox("Archived scenario", CASES)
-    scenario = cases[selected]
+    scenario_details(selected, cases[selected])
+    comparison(cases)
+    testing_history(cases)
+    st.subheader("Validation limits")
+    st.write("Recorded structure and metadata checks passed for all 21 outputs. "
+             "The independent gates passed all three case checks. These results do not establish substantive reliability.")
+    st.warning("T02 synthesis omitted an explicit dispatch pause. T03 synthesis conflated hypothetical missing "
+               "authorization with actual permission status and omitted the separately approved off-route condition.")
+    st.write("Some maturity, feasibility and benefit claims exceed the evidence. Actual NYU operating permission, route "
+             "measurements, costs and staffing remain unverified. Team freeze confirmation is pending.")
+    with st.expander("Full archived retest review"):
+        st.markdown(archive["review"])
+
+
+def scenario_details(selected, scenario):
     st.write(scenario["case"]["management_question"])
     st.subheader("Independent rule-based decision gate")
     gate = scenario["decision_gate"]
@@ -104,6 +119,10 @@ def render_archive():
             st.write(output["recommendation_management_implication"])
             st.write(output["confidence_and_uncertainty"])
             st.json(output["evidence"])
+            if output["abstention_or_more_information_needed"]:
+                st.write("Missing evidence and abstentions")
+                st.json(output["abstention_or_more_information_needed"])
+            st.caption(f"Response ID: {meta['runtime_response_id']}")
             st.json(output, expanded=False)
     st.subheader("Raw management synthesis")
     meta = scenario["synthesis_metadata"]
@@ -112,14 +131,38 @@ def render_archive():
     with st.expander("Case review notes"):
         for note in scenario["review"]:
             st.write(note)
-    comparison(cases)
-    testing_history(cases)
-    st.subheader("Validation limits")
-    st.write("Recorded structure and metadata checks passed for all 21 outputs. "
-             "The independent gates passed all three case checks. These results do not establish substantive reliability.")
-    st.warning("T02 synthesis omitted an explicit dispatch pause. T03 synthesis conflated hypothetical missing "
-               "authorization with actual permission status and omitted the separately approved off-route condition.")
-    st.write("Some maturity, feasibility and benefit claims exceed the evidence. Actual NYU operating permission, route "
-             "measurements, costs and staffing remain unverified. Team freeze confirmation is pending.")
-    with st.expander("Full archived retest review"):
-        st.markdown(archive["review"])
+
+
+def render_official():
+    try:
+        official = load_official()
+    except (OSError, ValueError, KeyError, TypeError, ValidationError) as exc:
+        st.error(f"Official archive verification failed: {exc}")
+        return
+    run, freeze, cases = (official[key] for key in ("run", "freeze", "cases"))
+    st.caption("Upstein → Brittany Hall · Spring 2027 proposal")
+    st.info(f"{run['frozen_version']} · User-designated frozen snapshot for the formal case and demo")
+    st.write(freeze["approval_scope"])
+    st.write(f"{', '.join(run['run_dates_america_new_york'])} (New York) · "
+             f"{run['model']} · {run['runtime']}")
+    st.write(f"{run['distinct_expert_calls']} fresh specialist executions · "
+             f"{run['course_validator_passes']} course validator passes · "
+             f"{run['exact_expert_metadata_matches']} exact metadata matches")
+    st.write(f"{run['new_syntheses']} new management syntheses · "
+             f"{run['independent_decision_gates']} independent decision gates · "
+             f"{run['reused_retest_outputs']} reused retest outputs")
+    st.write(f"{official['identical_prior_bodies']} specialist message bodies matched the retest byte for byte. "
+             "All 14 specialist calls have new runtime response IDs.")
+    selected = st.selectbox("Official scenario", OFFICIAL_CASES)
+    scenario_details(selected, cases[selected])
+    comparison(cases, official=True)
+    st.subheader("Observed T02 synthesis improvement")
+    st.write("Historical T02 omitted an explicit dispatch pause. Official T02 includes this sentence:")
+    st.markdown(f"> {PAUSE}")
+    with st.expander("Historical T02 raw synthesis"):
+        st.markdown(official["prior_t02_synthesis"])
+    st.subheader("Evidence limits")
+    st.write("NYU operating authorization, route measurements, staffing, costs and demand remain unverified. "
+             "Proposed operating owners still require assignment.")
+    st.write("Potential labor savings and shorter waits are hypotheses. Some market maturity and feasibility "
+             "claims exceed the available evidence. An accountable human must review any operating decision.")

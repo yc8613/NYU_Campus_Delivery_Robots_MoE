@@ -33,14 +33,14 @@ class ArchiveReplayTests(unittest.TestCase):
     def test_changed_archive_is_rejected(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "evidence.zip"
-            evidence = ROOT / "evidence" / self.archive["release"]["primary_classroom_evidence"]
+            evidence = ROOT / "evidence" / self.archive["release"]["archive"]
             path.write_bytes(evidence.read_bytes() + b"changed")
             with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
                 load_archive(path)
 
     def test_dashboard_renders_all_three_archived_cases_and_comparison(self):
         app = AppTest.from_file(str(ROOT / "streamlit_app.py")).run()
-        self.assertEqual(app.radio[0].value, "Verified local Qwen archive")
+        app.radio[0].set_value("Historical v0.4–v0.4.3 Retest Evidence").run()
         for case in CASES:
             app.selectbox[0].set_value(case).run()
             self.assertFalse(app.exception)

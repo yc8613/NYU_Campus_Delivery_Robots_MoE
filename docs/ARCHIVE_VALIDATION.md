@@ -1,6 +1,6 @@
-# v0.4.3 archive validation and compatibility
+# Historical v0.4.3 retest archive validation and compatibility
 
-The original evidence ZIP is retained byte for byte in `evidence/`. It contains 168 files: the checksum list and 167 covered files. These include 21 specialist records, three raw model syntheses, three independent gate records, raw HTTP envelopes, exact requests, validation metadata, the shared evidence, six superseded responses from each of v0.4 and v0.4.2 with corresponding envelopes and requests, and three inference source packages. The v0.3 baseline archive is referenced by hash in the supplied provenance; it is not included in this ZIP.
+The official T01/T02 package is documented in [official validation](OFFICIAL_RUN_VALIDATION.md). This page covers the historical retest. Its original evidence ZIP is retained byte for byte in `evidence/`. It contains 168 files: the checksum list and 167 covered files. These include 21 specialist records, three raw model syntheses, three independent gate records, raw HTTP envelopes, exact requests, validation metadata, the shared evidence, six superseded responses from each of v0.4 and v0.4.2 with corresponding envelopes and requests, and three inference source packages. The v0.3 baseline archive is referenced by hash in the supplied provenance; it is not included in this ZIP.
 
 ## Checks performed
 
