@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Hypothetical generative-AI assistant with agentic workflow routing; no independently verified current vendor capabilities",
+  "intended_application": "Retail customer-service inquiry classification, retrieval of approved policy information, reply drafting, and human routing; no autonomous refunds, account changes, or binding commitments",
+  "organization": "Hypothetical mid-sized US omnichannel retailer",
+  "industry_sector": "Retail",
+  "business_need": "Assess whether limited use can improve routine support handling without unacceptable errors",
+  "users_stakeholders": "Customers, frontline support agents, service manager, privacy/security team",
+  "capabilities_constraints": "Internal sandbox has demonstrated controlled integration; no independent production-readiness or local value evidence. Existing human-led and rules-based alternatives. Reversible limited deployment with human fallback. No validated peer adoption rate or ROI.",
+  "risk_consequence_context": "Routine low-consequence informational inquiries; escalation to human for exceptions, complaints, sensitive records, or consequential actions; rollback available.",
+  "management_question": "What bounded action should management take now and what evidence would reverse it?",
+  "time_horizon": "Next 90 days",
+  "additional_context": "CLASSROOM HYPOTHETICAL: technical sandbox integration demonstrated; local operational value and production reliability unverified; do not invent vendor or regulatory facts. Compare all cases against identical general ET evidence.",
+  "adoption_posture": "Balanced: permits a small, supervised and reversible trial with approved safeguards"
+}

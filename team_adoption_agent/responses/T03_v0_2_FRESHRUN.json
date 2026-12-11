@@ -1,0 +1,65 @@
+{
+  "agent": {
+    "name": "Group 2 Adoption Agent — Proposed Team Candidate",
+    "specialty": "Bounded adoption action and reversal conditions",
+    "version": "0.2-proposed-not-approved"
+  },
+  "analytical_question": "What bounded action should management take in the next 90 days for the hypothetical retail customer-service assistant, given significant financial consequences from incorrect informational replies, and what evidence would reverse that action?",
+  "general_et_finding": "Generative-AI assistance with agentic routing may support classification, retrieval, drafting, and handoff, but technical demonstration alone does not establish reliability, operational value, or safe production use. General technology evidence is unchanged by this case’s higher failure consequences; no independent vendor, market, or production evidence is supplied.",
+  "application_finding": "For retail support, policy-grounded drafting and routing could be evaluated against human-led and rules-based alternatives. The specified application excludes autonomous refunds, account changes, and binding commitments. Incorrect informational replies remain possible, and no measured local error rates, customer outcomes, or value results are provided.",
+  "organization_specific_finding": "The hypothetical retailer has demonstrated controlled sandbox integration and has human fallback and reversible limited deployment. Unlike a lower-consequence case, incorrect replies could predictably cause significant customer financial loss. Mandatory human review before any customer-visible output is therefore an exposure boundary, not evidence that the assistant is safe. Balanced management posture does not remove this boundary.",
+  "evidence": [
+    {
+      "claim": "Controlled integration was demonstrated in an internal sandbox.",
+      "source_or_reference": "T03 stipulated hypothetical case context",
+      "date_or_recency": "Undated classroom assumption",
+      "evidence_type": "stipulated case fact, not independently verified",
+      "notes": "Supports limited technical feasibility only, not production reliability."
+    },
+    {
+      "claim": "Incorrect informational replies could predictably cause significant customer financial loss; human review is mandatory before customer-visible output.",
+      "source_or_reference": "T03 risk_consequence_context",
+      "date_or_recency": "Undated classroom assumption",
+      "evidence_type": "stipulated consequence and control",
+      "notes": "The only intended case change is consequence severity; do not reinterpret it as a technical performance change."
+    },
+    {
+      "claim": "Local operational value and production reliability are unverified.",
+      "source_or_reference": "T03 capabilities_constraints and additional_context",
+      "date_or_recency": "Undated classroom assumption",
+      "evidence_type": "explicit evidence gap",
+      "notes": "No measured ROI, peer adoption, error rate, or customer harm frequency is supplied."
+    },
+    {
+      "claim": "Human-led and rules-based alternatives exist, and rollback is available.",
+      "source_or_reference": "T03 capabilities_constraints",
+      "date_or_recency": "Undated classroom assumption",
+      "evidence_type": "stipulated case fact",
+      "notes": "Alternatives and reversibility inform the bounded choice, not a claim of readiness."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "The sandbox integration demonstration is not proof of production performance or operational benefit.",
+    "Human review may mitigate customer exposure but its accuracy, capacity, and effectiveness have not been measured.",
+    "An aggressive advocate may argue that reversible testing is needed to learn; this is an interpretation, not independent evidence.",
+    "A conservative risk officer may argue that any customer-visible trial is premature given financial harm; this is a competing interpretation, not evidence of a nonremediable prohibition.",
+    "No independently verified vendor capabilities, market penetration, ROI, or regulatory conclusions are available."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in a strictly internal, reversible test posture because sandbox integration and the consequence boundary are stipulated; low confidence in customer-facing readiness or value. Harm severity is stipulated, but likelihood, review effectiveness, error rates, and operational benefit are unknown. Do not assign numeric confidence or unsupported thresholds.",
+  "value_opportunity_implication": "A controlled internal comparison of AI-assisted classification, retrieval, and drafting versus human-led or rules-based handling could identify potential efficiency and quality improvements without exposing customers to unverified replies. Measure both benefit and review burden; do not assume net value.",
+  "risk_governance_implication": "Keep all AI outputs in internal shadow mode during the initial experiment; no AI-generated response reaches customers without mandatory human review, and customer-visible AI-assisted rollout is not authorized by this recommendation. Use approved policy material, de-identified or appropriately controlled cases, logging, independent error review, privacy/security oversight, immediate stop rules, and human fallback. SubAgent 6 must assess staffing, workflow, review capacity, and operating ownership.",
+  "recommendation_management_implication": "Bounded Experiment — conduct a 90-day-or-shorter internal shadow-mode operational-value test using controlled cases and existing support staff, with zero unreviewed customer-visible AI output. The decisive factor is demonstrated sandbox integration paired with missing local value/reliability evidence and high financial consequences. Defer any customer-facing AI-assisted exposure until validated review effectiveness and risk controls support a separate human authorization. Closest rejected alternative: Proof of Concept, because no concrete unresolved sandbox integration hypothesis is identified; a blanket Reject for Present would also overstate the evidence absent a nonremediable prohibition. Designate a customer-service operations owner with privacy/security and risk reviewers; SubAgent 6 assesses implementation readiness. Reverse toward a separately authorized, tightly supervised customer-facing trial only after documented accuracy and harm-severity testing, effective human-review performance, acceptable review capacity, comparative value, and approved rollback controls. Reverse toward Defer or Reject for Present if material harmful errors persist, controls fail, or a nonremediable constraint emerges. This is not deployment, procurement, or budget approval.",
+  "change_monitoring_triggers": [
+    "Positive: documented internal evaluation against human-led/rules-based baseline shows reliable policy grounding, acceptable error severity, measurable net operational value, and reproducible results.",
+    "Positive: independent reviewers validate that mandatory human review catches financially consequential errors, with workable staffing and escalation capacity; management separately approves any customer-facing exposure.",
+    "Negative: any unreviewed AI output reaches customers, or a financially consequential error bypasses review; halt exposure and investigate immediately.",
+    "Negative: repeated material inaccuracies, stale policy retrieval, privacy/security incidents, or ineffective human-review workflows; suspend the test and reassess Defer or Reject for Present.",
+    "Negative: evaluation shows no useful net value after review workload or an organizational gate cannot be remediated within the horizon; Defer customer-facing exposure and reconsider the experiment."
+  ],
+  "abstention_or_more_information_needed": [
+    "No responsible conclusion on customer-facing deployment readiness is possible without an auditable case-level accuracy and financial-harm evaluation, including failure severity and review effectiveness.",
+    "Designate the service operations owner to supply baseline handling outcomes, evaluation protocol, review workload and escalation records; privacy/security reviewers to document data controls and incident/rollback procedures.",
+    "Request SubAgent 6 assessment of human-review capacity, workflows, ownership, training, and control operation; this specialist does not certify organizational readiness.",
+    "Reopen customer-facing exposure only after evidence is independently reviewed and a human decision-maker explicitly authorizes a bounded scope."
+  ]
+}

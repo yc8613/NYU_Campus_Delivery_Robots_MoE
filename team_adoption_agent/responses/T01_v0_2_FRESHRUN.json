@@ -1,0 +1,66 @@
+{
+  "agent": {
+    "name": "Group 2 Adoption Agent — Proposed Team Candidate",
+    "specialty": "Bounded adoption action and reversal conditions",
+    "version": "0.2-proposed-not-approved"
+  },
+  "analytical_question": "What bounded action should a hypothetical mid-sized US omnichannel retailer take over the next 90 days on a generative-AI customer-service assistant with agentic routing, and what evidence would reverse that action?",
+  "general_et_finding": "Generative-AI assistants with workflow routing may support classification, information retrieval, drafting, and routing, but capability in a controlled demonstration does not establish production reliability or operational value. General maturity, diffusion, comparative advantage, and vendor-specific performance are not independently established by this hypothetical case. These general evidence limitations remain unchanged across organizational postures.",
+  "application_finding": "For retail customer service, the proposed assistant has a plausible bounded role in routine informational inquiries, using approved policy material and human review. It should not autonomously issue refunds, alter accounts, or make binding commitments. The relevant value question is whether supervised use improves handling quality or efficiency relative to existing human-led and rules-based processes without increasing consequential errors.",
+  "organization_specific_finding": "The hypothetical retailer reports demonstrated controlled sandbox integration, permits a small reversible supervised trial, and has human fallback. This supports testing operational value, not a conclusion that production deployment is ready. Local value and production reliability remain unverified; low-consequence scope and balanced posture make a tightly bounded experiment proportionate, subject to safeguards and authorization.",
+  "evidence": [
+    {
+      "claim": "Controlled integration was demonstrated in an internal sandbox.",
+      "source_or_reference": "T01 CASE CONTEXT: capabilities_constraints and additional_context",
+      "date_or_recency": "Undated hypothetical classroom stipulation",
+      "evidence_type": "Supplied case assumption; not independently verified",
+      "notes": "Supports limited technical feasibility in the stated sandbox only; no production claim."
+    },
+    {
+      "claim": "The proposed scope excludes autonomous refunds, account changes, and binding commitments.",
+      "source_or_reference": "T01 CASE CONTEXT: intended_application",
+      "date_or_recency": "Undated hypothetical classroom stipulation",
+      "evidence_type": "Supplied scope constraint",
+      "notes": "Defines a lower-exposure application boundary rather than proof of safe operation."
+    },
+    {
+      "claim": "Human fallback and rollback are available, and management permits a small supervised reversible trial.",
+      "source_or_reference": "T01 CASE CONTEXT: risk_consequence_context and adoption_posture",
+      "date_or_recency": "Undated hypothetical classroom stipulation",
+      "evidence_type": "Supplied organizational assumption",
+      "notes": "Actual effectiveness and operating ownership of these safeguards require validation."
+    },
+    {
+      "claim": "Local operational value, production reliability, peer adoption rates, and ROI have not been validated.",
+      "source_or_reference": "T01 CASE CONTEXT: capabilities_constraints and additional_context",
+      "date_or_recency": "Undated hypothetical classroom stipulation",
+      "evidence_type": "Explicit missing-evidence statement",
+      "notes": "No quantitative benefit or market-readiness inference is warranted."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "A sandbox demonstration does not establish production reliability, customer acceptance, or sustained operational value.",
+    "No validated baseline comparison with human-led or rules-based alternatives is provided.",
+    "No independently verified vendor capability, market penetration, ROI, or production error-rate evidence is available.",
+    "An enthusiastic advocate could argue for immediate rollout based on sandbox progress; this interpretation overstates the evidence. A conservative officer could argue for complete deferral pending production proof; this interpretation may overlook the learning value of a reversible, supervised test. Neither objection is additional evidence.",
+    "Privacy/security review, current policy-source quality, escalation effectiveness, and staffing capacity are not established."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in selecting a bounded learning posture under the stipulated hypothetical conditions; low confidence in any production performance, ROI, or scale decision. The recommendation is conditional on validating safeguards before exposure. No numerical thresholds are asserted as established facts.",
+  "value_opportunity_implication": "A controlled comparison against current human-led and rules-based handling can test draft usefulness, correct routing, response quality, staff workload, and error burden. The opportunity is to generate local evidence, not to book assumed savings or claim competitive necessity.",
+  "risk_governance_implication": "Restrict eligible work to low-consequence informational inquiries; require approved policy sources, human review before any customer-facing response, escalation of exceptions and sensitive matters, logging, privacy/security review, stop authority, and a tested rollback path. Designate a service manager as experiment owner and involve privacy/security and frontline representatives. Refer staffing, workflows, control effectiveness, and operational readiness to Organizational Adoption SubAgent 6; this recommendation is not deployment, procurement, legal, or budget approval.",
+  "recommendation_management_implication": "Bounded Experiment — Over the next 90 days, designate a customer-service manager to oversee a small, time-limited supervised comparison, initially in internal shadow-mode using permitted low-consequence informational cases. Permit customer-facing assistance only after the responsible humans verify policy grounding, privacy/security controls, human review, escalation, and rollback; no autonomous consequential actions. Record quality, routing errors, staff effort, escalation outcomes, and baseline comparisons. The decisive factor is demonstrated sandbox integration combined with unresolved local operational value and reversible low-consequence testing conditions. Reject immediate Adopt/Implement as the closest alternative because production reliability and value remain unverified; a new PoC is not the primary action because no specific unresolved sandbox technical hypothesis is stipulated. Reverse toward Defer if safeguards cannot be validated or material errors arise; consider controlled expansion only if independently reviewed local evidence demonstrates acceptable value and risk and management separately authorizes it. SubAgent 6 must assess organizational readiness before any expansion.",
+  "change_monitoring_triggers": [
+    "Positive: Documented, reproducible local comparisons show improved or at least justified service outcomes against the human-led/rules-based baseline without unacceptable error or escalation burden; management may reconsider a further controlled phase after SubAgent 6 readiness review.",
+    "Positive: Responsible owners verify policy-source freshness, privacy/security controls, human review, escalation paths, and rollback effectiveness before any customer-facing exposure.",
+    "Negative: A consequential incorrect draft, sensitive-data exposure, unauthorized action, failed escalation, or failed rollback triggers immediate pause and investigation, with Defer or Reject for Present considered according to remediability.",
+    "Negative: Staff workload, review burden, or error rates negate demonstrated value compared with existing alternatives; stop or redesign the experiment rather than scale.",
+    "Evidence gate: If the asserted sandbox integration cannot be reproduced or documented, reopen the technical-feasibility question and consider a targeted PoC instead of operational-value testing."
+  ],
+  "abstention_or_more_information_needed": [
+    "Experiment owner to assign: obtain sandbox test records, integration boundaries, and reproducibility evidence before the supervised trial.",
+    "Service manager to assign: define the baseline, eligible inquiry sample, evaluation criteria, review protocol, observation period, and acceptable error/stop criteria before running the experiment; any numerical gates are proposals requiring approval.",
+    "Privacy/security owner to assign: verify permitted data, access controls, retention, and incident response before processing real customer information.",
+    "Operations owner to assign: demonstrate human escalation, review staffing, policy-source maintenance, and rollback; hand these readiness questions to SubAgent 6.",
+    "Human management must decide whether any customer-facing exposure is permitted; this specialist cannot certify production readiness, approve spending, or authorize deployment."
+  ]
+}
