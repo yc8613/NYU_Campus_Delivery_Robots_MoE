@@ -1,0 +1,29 @@
+{
+  "schema_validation": {
+    "T01": {
+      "exit_code": 0,
+      "stdout": "VALIDATION PASSED",
+      "stderr": ""
+    },
+    "T02": {
+      "exit_code": 0,
+      "stdout": "VALIDATION PASSED",
+      "stderr": ""
+    },
+    "T03": {
+      "exit_code": 0,
+      "stdout": "VALIDATION PASSED",
+      "stderr": ""
+    },
+    "T04": {
+      "exit_code": 0,
+      "stdout": "VALIDATION PASSED",
+      "stderr": ""
+    }
+  },
+  "frozen_core": {
+    "exit_code": 0,
+    "stdout": "FROZEN CORE INTACT",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "candidate_prompt_packets_prepared": 10,
+  "candidate_independent_executions_verified": 0,
+  "assistant_analytical_drafts": 8,
+  "synthesized_agent_executions_verified": 0,
+  "historical_milestones_independently_verified": false,
+  "team_approval_documented": false,
+  "candidate_count": 5,
+  "new_Li_candidate_independent_common_executions_verified": 0,
+  "candidate_responses_received": 10,
+  "team_responses_received": 2,
+  "structural_validations_passed": 12,
+  "team_approval_user_reported": true,
+  "reported_approval_count": 5,
+  "changes_requested_reported": 0,
+  "approval_independently_documented": false,
+  "independent_execution_provenance_verified": false,
+  "agent_specialist_changed_after_tests": false
+}

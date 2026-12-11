@@ -1,0 +1,130 @@
+[
+  {
+    "file": "GITHUB_WORKING_COPY.md",
+    "exact_match": true
+  },
+  {
+    "file": "FROZEN_CORE_SHA256.txt",
+    "exact_match": true
+  },
+  {
+    "file": "VERSION.txt",
+    "exact_match": true
+  },
+  {
+    "file": ".gitignore",
+    "exact_match": true
+  },
+  {
+    "file": "requirements.txt",
+    "exact_match": true
+  },
+  {
+    "file": "START_HERE.md",
+    "exact_match": true
+  },
+  {
+    "file": "CHATGPT_CODEX_WORKFLOW.md",
+    "exact_match": true
+  },
+  {
+    "file": "README.md",
+    "exact_match": true
+  },
+  {
+    "file": "PACKAGE_SHA256.txt",
+    "exact_match": true
+  },
+  {
+    "file": "examples/toy_agent/agent_metadata.json",
+    "exact_match": true
+  },
+  {
+    "file": "examples/toy_agent/specialist_instructions.md",
+    "exact_match": true
+  },
+  {
+    "file": "examples/toy_agent/cases/primary.json",
+    "exact_match": true
+  },
+  {
+    "file": "examples/toy_agent/responses/primary_response.json",
+    "exact_match": true
+  },
+  {
+    "file": "work/toy_agent_primary_prompt.txt",
+    "exact_match": true
+  },
+  {
+    "file": "work/.gitkeep",
+    "exact_match": true
+  },
+  {
+    "file": "tools/check_frozen_core.py",
+    "exact_match": true
+  },
+  {
+    "file": "tools/validate_response.py",
+    "exact_match": true
+  },
+  {
+    "file": "tools/build_prompt.py",
+    "exact_match": true
+  },
+  {
+    "file": "tools/new_agent.py",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/agent_metadata.json",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/specialist_instructions.md",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/README.md",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/records/agent_record.md",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/cases/primary.json",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/cases/contrast_1.json",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/cases/contrast_2.json",
+    "exact_match": true
+  },
+  {
+    "file": "agents/_template/responses/.gitkeep",
+    "exact_match": true
+  },
+  {
+    "file": "core/output_schema.json",
+    "exact_match": true
+  },
+  {
+    "file": "core/common_instructions.md",
+    "exact_match": true
+  },
+  {
+    "file": "core/input_schema.json",
+    "exact_match": true
+  },
+  {
+    "file": "docs/Emerging_Technologies_Common_Agent_Scaffold_Student_Guide_v2.docx",
+    "exact_match": true
+  },
+  {
+    "file": "docs/Emerging_Technologies_Agent_Record_Template.docx",
+    "exact_match": true
+  }
+]

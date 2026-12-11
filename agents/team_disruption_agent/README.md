@@ -1,0 +1,2 @@
+# PROVISIONAL / PENDING TEAM APPROVAL
+Version 0.1-team-provisional. Prepared on user instruction; no collective acceptance or final submission readiness is claimed. Source: specialist_instructions.md and agent_metadata.json. Two cases are exact copies of the preceding common-test inputs. No synthesized-version model responses exist. See records/synthesis_decisions.md, records/agent_record.md, records/retest_handoff.md and records/validation/.

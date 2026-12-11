@@ -1,0 +1,67 @@
+{
+  "agent": {
+    "name": "Group 2 Adoption Agent — Proposed Team Candidate",
+    "specialty": "Bounded adoption action and reversal conditions",
+    "version": "0.2-proposed-not-approved"
+  },
+  "analytical_question": "For a hypothetical mid-sized omnichannel retailer with demonstrated sandbox integration but unverified local value and production reliability, what bounded action is justified over the next 90 days under conservative leadership that permits internal shadow-mode testing but requires stronger evidence before customer exposure?",
+  "general_et_finding": "Generative-AI assistants with agentic routing may support information retrieval, drafting, classification, and workflow handoffs, but general technical promise alone does not establish reliable operational performance, economic value, diffusion, or production suitability. No independently verified vendor, market, or performance evidence is supplied in this hypothetical case.",
+  "application_finding": "For routine retail customer-service inquiries, an assistant could draft responses from approved policy content and route exceptions to people. Its value depends on measured answer fidelity, routing quality, human workload, and comparison with existing human-led or rules-based handling. Autonomous refunds, account changes, and binding commitments are outside scope.",
+  "organization_specific_finding": "The hypothetical retailer reports controlled sandbox integration, while local operational value and production reliability remain unverified. Conservative leadership has not authorized customer-visible exposure but permits supervised internal shadow-mode evaluation. This changes the acceptable exposure and evidence gate, not the underlying general technology finding or the stipulated sandbox result.",
+  "evidence": [
+    {
+      "claim": "Controlled integration was demonstrated in an internal sandbox.",
+      "source_or_reference": "T02 hypothetical case context: capabilities_constraints and additional_context",
+      "date_or_recency": "Undated classroom stipulation; 90-day decision horizon",
+      "evidence_type": "Supplied hypothetical case assertion; not independently audited",
+      "notes": "Supports a limited feasibility premise, not production readiness or operational value."
+    },
+    {
+      "claim": "Local operational value and production reliability are unverified.",
+      "source_or_reference": "T02 hypothetical case context: capabilities_constraints and additional_context",
+      "date_or_recency": "Undated classroom stipulation",
+      "evidence_type": "Explicit evidence gap",
+      "notes": "No measured comparative performance, error rate, cost benefit, or verified ROI is provided."
+    },
+    {
+      "claim": "Leadership requires stronger evidence before exposing customers, while internal supervised shadow-mode evaluation is permitted.",
+      "source_or_reference": "T02 hypothetical case context: adoption_posture",
+      "date_or_recency": "Current hypothetical management posture for next 90 days",
+      "evidence_type": "Supplied organizational constraint",
+      "notes": "Affects deployment boundary and decision gate without changing technical evidence."
+    },
+    {
+      "claim": "Human-led and rules-based alternatives exist, and a human fallback and rollback are described.",
+      "source_or_reference": "T02 hypothetical case context: capabilities_constraints and risk_consequence_context",
+      "date_or_recency": "Undated classroom stipulation",
+      "evidence_type": "Supplied hypothetical operating assumptions",
+      "notes": "Their comparative performance and the effectiveness of fallback and rollback are not verified."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Technology-advocate critique: sandbox integration and reversible low-consequence use could justify a small customer-facing pilot sooner; however, integration is not evidence of reliable customer outcomes, and the conservative exposure gate remains binding.",
+    "Risk-officer critique: any AI trial could waste staff time or expose sensitive information; a supervised, non-customer-visible shadow-mode experiment can be bounded and stopped, subject to approved data handling and human oversight.",
+    "No independently verified vendor capabilities, local outcome measurements, peer adoption rate, ROI, production reliability, or comparative baseline are supplied.",
+    "A stated ability to roll back does not establish that rollback procedures have been exercised or will work in production.",
+    "Shadow-mode results may not fully predict live customer behavior or operational load."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in recommending an internal-only evaluation posture because the case expressly permits it and stipulates prior sandbox integration. Low confidence in customer-facing readiness or positive net value because comparative outcomes, production reliability, and control effectiveness have not been verified. The recommendation is conditional on secure, supervised internal testing being operationally feasible; it does not certify readiness.",
+  "value_opportunity_implication": "An internal shadow-mode comparison can test whether drafts and routing improve handling of routine inquiries relative to current human-led and rules-based processes, while identifying correction effort and failure patterns before customers are exposed. Any time or cost savings remain hypotheses until measured.",
+  "risk_governance_implication": "Keep the assistant non-customer-visible, prohibit autonomous consequential actions, use approved or appropriately protected test information, require human review of outputs, log errors and escalations, and maintain stop criteria. Designate a service manager as decision owner with privacy/security oversight; refer staffing, workflows, controls, and resource readiness to Organizational Adoption SubAgent 6. Human management retains all release authority.",
+  "recommendation_management_implication": "Primary action: Bounded Experiment — INTERNAL SUPERVISED SHADOW-MODE ONLY for the next 90 days; defer all customer-facing exposure. Assign a service manager to own a pre-registered comparison of assistant drafts/classification/routing against existing human-led and rules-based handling, with privacy/security review, sampled human adjudication, incident logging, and an explicit stop decision. The decisive factor is that sandbox integration is stipulated but operational value and production reliability are not verified, while conservative leadership permits internal evaluation but requires stronger proof before customer exposure. Closest rejected alternative: Proof of Concept, because no specific unresolved integration-feasibility hypothesis is identified; the next question is operational value under controlled conditions. Customer-facing Adopt/Implement is also unjustified. Reconsider customer exposure only after documented comparative results, error and escalation review, tested controls and rollback, and explicit management authorization; otherwise continue internal testing, narrow scope, or defer.",
+  "change_monitoring_triggers": [
+    "Positive: independently reviewed shadow-mode records demonstrate reliable policy-grounded drafting and appropriate human routing on a representative agreed evaluation set, compared with the existing baseline; management may consider a separately authorized limited exposure decision.",
+    "Positive: documented human correction burden and workflow outcomes show meaningful operational benefit under pre-agreed decision criteria rather than unsupported numerical targets.",
+    "Positive: privacy/security owners verify data handling, logging, escalation, and rollback exercises, and SubAgent 6 identifies feasible operating ownership and staffing; this permits reconsideration, not automatic adoption.",
+    "Negative: material hallucinations, sensitive-data exposure, missed escalations, or consequential-action attempts trigger immediate pause and incident review.",
+    "Negative: repeated errors, excessive review burden, poor comparison with rules-based alternatives, or inability to reproduce sandbox behavior trigger redesign or Defer.",
+    "At the 90-day review, missing or conflicting evidence prevents customer exposure; management documents whether to extend the bounded experiment, Defer, or stop."
+  ],
+  "abstention_or_more_information_needed": [
+    "Before any customer-facing authorization, the service manager must provide a documented baseline, representative shadow-mode evaluation cases, adjudicated error and escalation results, correction effort, and comparative operational outcomes.",
+    "Privacy/security owners must confirm permitted test data, access controls, audit records, and incident handling; no compliance certification is inferred.",
+    "Technical owners must supply repeatable integration records, production-relevant reliability tests, and demonstrated rollback and human fallback procedures.",
+    "Management must define acceptable qualitative or evidence-supported quantitative decision criteria and explicitly approve any change in customer exposure; no universal threshold is assumed.",
+    "Organizational Adoption SubAgent 6 must assess staffing, workflows, governance, capacity, and operating ownership; this specialist does not approve implementation, procurement, budget, or production release."
+  ]
+}

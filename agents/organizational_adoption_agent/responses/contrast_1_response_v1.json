@@ -1,0 +1,75 @@
+{
+  "agent": {
+    "name": "Organizational Adoption Agent",
+    "specialty": "Organizational readiness and sustainment of human-reviewed AI customer-service drafting",
+    "version": "0.1-team-approved-design"
+  },
+  "analytical_question": "For hypothetical Retailer B over the next 90 days, which implementation stage is supportable for retrieval-assisted, human-reviewed order-status and return-policy drafting, and what evidence, owners, and actions govern advancement?",
+  "general_et_finding": "Generative AI with retrieval-assisted drafting can produce candidate customer-service text using supplied order and policy context, but retrieval does not guarantee factual accuracy, current policy interpretation, privacy protection, or consistent behavior. Human review and grounded evaluation remain necessary. No independently verified technology performance or universal maturity claim is supplied in this scenario.",
+  "application_finding": "The bounded application is drafting routine order-status and return-policy replies for trained staff to approve before each outbound message. Read-only order lookup and versioned policy documents can support grounded drafting, subject to permission checks and validation. Automated sending, refunds, exceptions, and other execution are outside scope. Escalate ambiguous eligibility, conflicting policy, missing records, or sensitive requests rather than fabricate an answer.",
+  "organization_specific_finding": "Retailer B is hypothetically better positioned for a controlled live pilot than an organization lacking sponsorship, staffing, and controls; however, all case facts are scenario assumptions, not verified operational evidence. Eight-dimension readiness matrix (status reflects assumed case facts, not independently validated documents): (1) Leadership/sponsorship — Supported (assumed): executive sponsor and funded 90-day pilot; implication: accountable direction exists; action: verify written authorization and scope; owner: executive sponsor. (2) Staff skills — Supported (assumed): trained reviewers on every shift; implication: human approval is operationally plausible; action: validate training records, capacity, and escalation exercises; owner: customer-service supervisor. (3) Workflow/process — Partial: human approval and incident escalation specified, but live queue handling and exception pathways not demonstrated; action: dry-run approval, handoff, and fallback workflows; owner: operations lead. (4) Infrastructure/data — Partial: approved read-only lookup and versioned policy documents assumed, but access controls, freshness, and live integration are unverified; action: test authorization, retrieval quality, and policy version handling; owner: IT/security lead. (5) Resources/budget — Supported for pilot (assumed): funded 90-day pilot; sustained resourcing Unknown; action: confirm budget approval and expansion economics; owner: sponsor/finance. (6) Governance/risk — Partial: privacy/security review, audit logging, incident escalation and shutdown authority are specified, but live controls and thresholds remain unverified; action: evidence review and pre-live control tests; owner: security/privacy lead. (7) Culture/change — Unknown: reviewer adoption, feedback, and change fatigue are not documented; action: obtain frontline feedback and adoption baseline; owner: customer-service supervisor. (8) Operating ownership — Supported for pilot (assumed): named operations owner and shutdown authority; sustained ownership beyond pilot Unknown; action: verify RACI, coverage and long-term service ownership; owner: operations lead. Unknowns must not be relabeled proven gaps.",
+  "evidence": [
+    {
+      "claim": "Retailer B has executive sponsorship and funding for a 90-day pilot.",
+      "source_or_reference": "Supplied hypothetical CASE CONTEXT: capabilities_constraints",
+      "date_or_recency": "Scenario supplied for this run; no documentary date",
+      "evidence_type": "Scenario assumption, unverified",
+      "notes": "Supports conditional pilot planning only; obtain signed approval and funding record."
+    },
+    {
+      "claim": "Trained reviewers cover every shift and every outbound reply requires human approval.",
+      "source_or_reference": "Supplied hypothetical CASE CONTEXT: intended_application and capabilities_constraints",
+      "date_or_recency": "Scenario supplied for this run",
+      "evidence_type": "Scenario assumption, unverified",
+      "notes": "Confirm staffing roster, reviewer training and approval logs before live use."
+    },
+    {
+      "claim": "Read-only order lookup, versioned policy documents, and recorded privacy/security review are described.",
+      "source_or_reference": "Supplied hypothetical CASE CONTEXT: capabilities_constraints",
+      "date_or_recency": "Scenario supplied for this run",
+      "evidence_type": "Scenario assumption, unverified",
+      "notes": "Check permission boundaries, version freshness and security review scope."
+    },
+    {
+      "claim": "An operations owner, shutdown authority, incident escalation and audit logging are specified.",
+      "source_or_reference": "Supplied hypothetical CASE CONTEXT: capabilities_constraints",
+      "date_or_recency": "Scenario supplied for this run",
+      "evidence_type": "Scenario assumption, unverified",
+      "notes": "Verify named individuals, on-call coverage, stop procedures and audit samples."
+    },
+    {
+      "claim": "Sandbox accuracy and correction-time results exist, but sustained value has not been established.",
+      "source_or_reference": "Supplied hypothetical CASE CONTEXT: capabilities_constraints",
+      "date_or_recency": "Scenario supplied for this run",
+      "evidence_type": "Scenario assumption, unverified",
+      "notes": "No numerical results, denominators, evaluation thresholds or underlying reports supplied; do not infer performance."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Every organizational capability in the case is explicitly hypothetical; none is independently documented or verified.",
+    "Sandbox metrics are said to exist but no results, sample composition, thresholds or error categories are supplied.",
+    "Pilot funding does not demonstrate sustainable post-pilot budget or operating ownership.",
+    "Staff training and assigned coverage do not establish real-world compliance, workload feasibility, or reviewer acceptance.",
+    "No verified live data-access tests, rollback drill, incident exercise, or audit samples are included.",
+    "No external current evidence was consulted; broad claims about generative AI performance remain qualitative."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in the conditional stage-gate logic given the stated assumptions; low confidence in actual organizational readiness because the organization and all capability claims are hypothetical and supporting records are absent. The general ET assessment is qualitative rather than a measured reliability estimate. Unknown evidence at a live gate prevents unconditional authorization.",
+  "value_opportunity_implication": "The opportunity is reduced drafting effort and more consistent use of approved policy sources while keeping humans accountable for outbound messages. Measure reviewer correction time, total handling time, acceptance/edit rates, accuracy by scenario, escalation frequency, and customer outcomes against a baseline; no benefit magnitude or ROI can be asserted from the provided case.",
+  "risk_governance_implication": "Require reviewer approval of every outbound reply; enforce read-only access and least-privilege handling of customer records; prohibit autonomous refunds, policy exceptions, unapproved communications, and exposure of student/employee data. Predefine escalation for uncertain eligibility, missing/conflicting order information, privacy concerns and suspected incorrect drafts. Verify audit logging, incident response, named stop authority, and a tested rollback before any live pilot. Ranked consequential issues: P0 (live gate) unverified operational authorization/control evidence—sponsor and security/privacy leads must provide sign-offs and access tests; P0 (live gate) unverified reviewer/stop/escalation execution—operations lead must demonstrate shift coverage, approval logging and stop drill; P1 (expansion) unknown sustained ownership and funding—sponsor and operations lead must establish post-pilot RACI and budget; P1 (expansion) missing measured pilot thresholds and evidence of durable value—analytics lead and supervisor must agree metrics and monitor outcomes; P2 culture/adoption uncertainty—supervisor must collect reviewer feedback and address friction. These are evidence gaps and validation dependencies, not proven organizational failures.",
+  "recommendation_management_implication": "Stage decisions: Preparation — conditionally supportable under scenario assumptions; sponsor authorizes scope, budget and responsibilities. Sandbox — conditionally supportable using nonproduction or appropriately protected data, with evaluated order/policy scenarios and reviewer exercises; IT/security and operations lead own controls. Controlled live pilot — do not grant unconditional approval from this prompt; may proceed only after P0 documentation is verified, approval and escalation workflows tested, privacy/security sign-off recorded, metrics/stop thresholds agreed, and named operations owner and stop authority confirmed. Sponsor plus security/privacy and operations leads sign the gate. Limit pilot scope and volume, require review of every message, and maintain immediate fallback to manual service. Sustained rollout — not currently supportable: require measured pilot quality, customer and reviewer outcomes, incident review, confirmed ongoing budget, operating RACI, monitoring and rollback readiness before a separate expansion decision. In the next 90 days, sequence documentary validation and sandbox checks first, bounded live evaluation second if gates pass, and a documented go/hold/stop decision at the end; do not treat the 90-day horizon as automatic rollout approval.",
+  "change_monitoring_triggers": [
+    "Stop or revert to manual drafting if an unapproved message is sent, a privacy breach is suspected, or a prohibited refund/exception action occurs.",
+    "Pause affected workflows when retrieval returns stale or conflicting policy versions, unauthorized order data, or repeated materially incorrect eligibility information.",
+    "Escalate when measured draft accuracy, reviewer correction time, escalation timeliness, or customer outcomes breach thresholds agreed before the pilot; numerical thresholds are not supplied.",
+    "Reassess the live gate if reviewer coverage, named owner, shutdown authority, funding, or security approval changes.",
+    "Reassess expansion after pilot evidence establishes or fails to establish sustained value and operational capacity."
+  ],
+  "abstention_or_more_information_needed": [
+    "Request written sponsor approval, authorized pilot scope, funding record and stage-gate sign-offs.",
+    "Request named RACI and on-call owner, reviewer shift roster, training evidence, escalation map, incident response plan and tested stop/rollback procedure.",
+    "Request approved data-access permissions, security/privacy review record, audit-log sample, policy source/version control and retrieval freshness test results.",
+    "Request sandbox evaluation report with scenario counts, accuracy and correction-time results, baselines, error categories, and precommitted pilot thresholds.",
+    "Request reviewer feedback and workload evidence, and a sustained budget/ownership plan before expansion.",
+    "Abstain from claiming real-world readiness or authorizing live deployment until the P0 evidence is independently verified."
+  ]
+}

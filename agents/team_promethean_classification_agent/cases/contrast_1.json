@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Generative AI (deployed text-generation and language-assistance systems)",
+  "industry_sector": "Healthcare",
+  "time_horizon": "Near 0–12 months; mid 12–36 months; long 36–60 months",
+  "additional_context": "COMMON TEST EVIDENCE POLICY: The cases intentionally provide no independently verified quantitative capability, market-reach, medical efficacy, or irreversibility evidence. Treat descriptive facts as hypothetical stipulations. Do not browse or invent sources during the matched comparison. General technology evidence is identical across all three cases. Preserve minority view: Potential Promethean is a contested hypothesis, not approved classification.",
+  "intended_application": "Draft non-binding summaries for hospital clinicians, never autonomously diagnose or treat",
+  "organization": "Fictional Riverside Hospital",
+  "business_need": "Reduce administrative summarization burden without degrading patient safety",
+  "users_stakeholders": "Clinicians, patients, safety office, IT security, compliance and hospital leadership",
+  "adoption_posture": "High-risk, safety-first; no live deployment without independent clinical validation",
+  "capabilities_constraints": "No verified local clinical accuracy, prospective trials, privacy review, or safety-case evidence provided",
+  "risk_consequence_context": "Potential patient harm, biased or fabricated summaries, confidentiality and clinical accountability",
+  "management_question": "Does the same broad significance justify immediate hospital use? State evidence gates and conditions."
+}

@@ -1,0 +1,43 @@
+{
+  "status": "team_approved_user_reported_no_changes",
+  "adopt": {
+    "Chen": [
+      "application-specific commercial gates",
+      "source-date discipline"
+    ],
+    "Yao": [
+      "product-family member-level assessment",
+      "commercialization vs profitability"
+    ],
+    "Man Huang": [
+      "component vs complete workflow vs realized value"
+    ],
+    "Gu": [
+      "comparison-unit alignment",
+      "uncertainty and indeterminate comparison"
+    ],
+    "Li Mingxin": [
+      "approval is not enterprise or proof of paid repeatable delivery",
+      "stage distributions for multi-product families",
+      "overstatement scan and source recency gates"
+    ]
+  },
+  "combine": [
+    "evidence-gated historical timeline",
+    "general/application/organization distinction",
+    "explicit abstention and alternative classifications",
+    "regulatory/authorization milestone versus actual commercial operations and scale"
+  ],
+  "reject": [
+    "forced stage differences",
+    "automatic maturity transfer",
+    "launch equals profitability",
+    "schema validity equals evidence validity",
+    "regulatory approval or review filing alone proves entrepreneurship or enterprise"
+  ],
+  "team_approval": "5/5 user-reported; original messages not provided",
+  "independent_common_tests": 0,
+  "common_test_responses_archived": 12,
+  "structural_validations_passed": 12,
+  "independent_execution_provenance_verified": false
+}

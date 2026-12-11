@@ -1,0 +1,27 @@
+[
+  {
+    "candidate": "Chen",
+    "sha256": "f4a50e0bfc2445d342b89b191ff745ecbbedf5bc43d19e04c4bdb3c67a516eba",
+    "matches_preparation_manifest": true
+  },
+  {
+    "candidate": "Yao",
+    "sha256": "b156fb25138a7ac89464731ea48e579c1c911bf4174c0fd2b163d076c663a0d2",
+    "matches_preparation_manifest": true
+  },
+  {
+    "candidate": "Li",
+    "sha256": "3ad887f4e05ca45e70809311cddc586a0acefd34af28b9093d53606f13e9f343",
+    "matches_preparation_manifest": true
+  },
+  {
+    "candidate": "mh8190",
+    "sha256": "5cbd134b3e969f08df86dd82d7aa15c5fa4b0f99065d8d5973d4b7eda761b2d4",
+    "matches_preparation_manifest": true
+  },
+  {
+    "candidate": "gjn",
+    "sha256": "ef70d294f525f2b2b12e6f23a6105214e104ea3ac63dad4e24c19c7f3506b5f2",
+    "matches_preparation_manifest": true
+  }
+]

@@ -1,0 +1,8 @@
+Assignment 8 — Emerging Technology Landscape Agent
+
+I developed and tested the Agentic AI landscape specialist using a retail customer-service primary case and a hospital-administration contrast. The package includes original v0.1 baselines, v0.2 fresh-run JSON responses, documented revision, source-qualification notes, Agent Record Sections A–E, Agent Output Report, Independent Professional Judgment, AI Use and Verification Note, and Craft Gained reflection. The source review supports governance framing, not comparative ROI, vendor leadership or deployment readiness.
+
+Repository: https://github.com/yc8613/MASY1800_Emerging_Technologies
+Branch: assignment-8-landscape-agent
+Verified pre-reupload commit: 794c7609efc718eaf31baa3b915a726c799c7b32
+Final reupload commit: [PASTE NEW GITHUB SHA AFTER UPLOAD]

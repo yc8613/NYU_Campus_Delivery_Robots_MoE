@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Hypothetical generative-AI assistant with agentic workflow routing; no independently verified current vendor capabilities",
+  "intended_application": "Retail customer-service inquiry classification, retrieval of approved policy information, reply drafting, and human routing; no autonomous refunds, account changes, or binding commitments",
+  "organization": "Hypothetical mid-sized US omnichannel retailer",
+  "industry_sector": "Retail",
+  "business_need": "Assess whether limited use can improve routine support handling without unacceptable errors",
+  "users_stakeholders": "Customers, frontline support agents, service manager, privacy/security team",
+  "capabilities_constraints": "An internal sandbox integration is asserted to have occurred, but completion records are unavailable and it cannot currently be verified. Rollback and human-escalation test records and an accountable owner are also unavailable. No independent production-readiness or local value evidence. Existing human-led and rules-based alternatives. No validated peer adoption rate or ROI.",
+  "risk_consequence_context": "Routine low-consequence informational inquiries; escalation to human for exceptions, complaints, sensitive records, or consequential actions; rollback available.",
+  "management_question": "What bounded action should management take now and what evidence would reverse it?",
+  "time_horizon": "Next 90 days",
+  "additional_context": "CLASSROOM HYPOTHETICAL \u2014 CLARIFIED FOLLOW-UP CASE (not the historical T04 input): technical integration, rollback and human escalation are unverified claims, not confirmed failures. Request specific records and responsible owner before approving exposure.",
+  "adoption_posture": "Balanced: permits a small, supervised and reversible trial with approved safeguards"
+}

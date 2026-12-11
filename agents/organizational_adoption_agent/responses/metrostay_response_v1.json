@@ -1,0 +1,77 @@
+{
+  "agent": {
+    "name": "Organizational Adoption Agent",
+    "specialty": "Organizational readiness and sustainment of human-reviewed AI customer-service drafting",
+    "version": "0.2-team-revision-test"
+  },
+  "analytical_question": "Can MetroStay responsibly prepare, sandbox-test, pilot, and sustain staff-approved AI maintenance triage and dispatch recommendations across eight properties within a 90-day readiness assessment?",
+  "general_et_finding": "Agentic AI with retrieval can potentially classify requests, retrieve equipment guidance and draft recommendations, but retrieval relevance, factual accuracy, safety classification, integration reliability and human oversight must be evaluated for the specific workflow. No supplied independent benchmark establishes performance or universal maturity. The organization’s connector constraints do not change these general technology properties.",
+  "application_finding": "Maintenance triage and draft work orders are plausible bounded assistance tasks, not proven safe or effective. Urgent hazards require immediate established human escalation; dispatch recommendations must never execute without authorized staff approval, override and stop capability. Compare outputs with labeled historical maintenance cases, including urgent incidents, duplicates, ambiguous descriptions and property-specific equipment; evaluate critical-case recall, classification, retrieval grounding, work-order completeness, duplicate rate and human corrections against thresholds set and approved before live use. Q6 choice: evaluate task–technology fit using labeled maintenance cases and safety-weighted criteria, not generic demonstrations or sandbox fluency.",
+  "organization_specific_finding": "MetroStay is ready for bounded preparation and potentially isolated sandbox testing, but NOT an authorized live pilot or eight-property rollout. Scenario assumptions: four properties have compatible ticketing; four lack the connector; technicians report duplicate tickets and missing local equipment details; training varies; no 24/7 operations owner, urgent-incident escalation authority or approved production budget is assigned. Promising archived-case drafts demonstrate only early sandbox feasibility. Q1 choice: distinguish technology/task potential from each property’s operational readiness. Q2 choice: missing named dispatch stop/override and urgent escalation authority blocks live use. Q3 choice: prioritize owner, safety handoffs, permissions and tested fallback before scaling.",
+  "evidence": [
+    {
+      "claim": "Archived maintenance-request sandbox drafts are promising; no live deployment is authorized.",
+      "source_or_reference": "MetroStay case context: adoption_posture",
+      "date_or_recency": "Undated classroom scenario supplied for this run",
+      "evidence_type": "scenario assumption, not independently verified",
+      "notes": "No measured performance, sample size or signed authorization supplied."
+    },
+    {
+      "claim": "Four properties have compatible ticketing tools; four older systems lack the needed connector.",
+      "source_or_reference": "MetroStay case context: capabilities_constraints",
+      "date_or_recency": "Undated classroom scenario",
+      "evidence_type": "scenario assumption",
+      "notes": "Compatibility does not establish end-to-end integration or permissions."
+    },
+    {
+      "claim": "Technicians report occasional duplicates and missing local equipment details; training varies by property.",
+      "source_or_reference": "MetroStay case context: capabilities_constraints",
+      "date_or_recency": "Undated classroom scenario",
+      "evidence_type": "scenario assumption",
+      "notes": "Q4 choice: treat technician feedback as actionable defect evidence; trace duplicate causes and audit local guide coverage before pilot."
+    },
+    {
+      "claim": "No 24/7 operations owner, urgent-incident escalation authority or approved production budget has been assigned.",
+      "source_or_reference": "MetroStay case context: capabilities_constraints",
+      "date_or_recency": "Undated classroom scenario",
+      "evidence_type": "scenario assumption of verified absence within case",
+      "notes": "Do not infer that no limited-hours owner exists; obtain named coverage roster and signed authority."
+    },
+    {
+      "claim": "Safety risks include missed urgent cases, unauthorized dispatch, duplicate work orders and delayed escalation.",
+      "source_or_reference": "MetroStay case context: risk_consequence_context",
+      "date_or_recency": "Undated classroom scenario",
+      "evidence_type": "scenario-defined risk, not observed incident rate",
+      "notes": "Severity is inferred from potential consequences; incidence and thresholds are unknown."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Promising archived-case drafts are not live safety evidence and may omit difficult or rare incidents.",
+    "No independent AI performance study, labeled case-set results, error rates, service metrics or vendor claims were supplied.",
+    "The specialist was designed for retail customer-service drafting; maintenance dispatch is an out-of-domain robustness test. Retail refunds, returns and customer-message approval rules are not directly applicable.",
+    "The four nominally compatible properties may still have unknown data quality, permission or workflow problems.",
+    "No evidence confirms staffing coverage, safety escalation routing, equipment-guide version control, incident procedures, privacy/security authorization, budget amount or ongoing ownership."
+  ],
+  "confidence_and_uncertainty": "High confidence in the stage-gate conclusion conditional on the supplied classroom assumptions; low confidence in actual system effectiveness, comparative property readiness and achievable benefits. Gap means scenario explicitly says absent; Partial means evidence of an incomplete capability; Unknown means no evidence either way. No external verification was conducted; this is a scenario-only assessment.",
+  "value_opportunity_implication": "Potential value is faster triage, more complete draft work orders and better guide access, conditional on avoiding duplicates and safety delays. Measure baseline versus human-reviewed pilot on triage time, correction burden, completeness, urgent-case detection, duplicate creation and escalation timeliness. Do not assert savings or accuracy figures. Q4 choice: use technician reports to refine retrieval sources, property identifiers, deduplication and workflow checks rather than discounting them as resistance.",
+  "risk_governance_implication": "For any live maintenance workflow: prohibit autonomous dispatch and changes to work orders without explicit authorized approval; preserve per-decision audit trails; ensure a supervisor can override and stop; route suspected urgent safety cases immediately through an approved human channel; verify least-privilege access, permitted data use, current property-specific equipment guides, tested fallback, incident escalation and monitoring. An unknown after-hours reviewer or escalation route means NO after-hours pilot; a staffed-hours-only pilot requires separate approval, verified staffing and fallback. Avoid treating a generic human reviewer as a substitute for a designated safety decision-maker.",
+  "recommendation_management_implication": "STAGE DECISIONS: Preparation: authorize scoped planning, inventory, risk mapping and evidence collection (not production access). Sandbox: conditional GO for isolated/de-identified archived cases after data-use authorization, test protocol and responsible sandbox lead; do not assume these prerequisites are already met. Controlled live pilot: NO-GO until all P0 controls below are evidenced and signed off, possibly limited to one compatible property and verified staffed hours. Sustained rollout: NO-GO; require post-pilot evidence, property-by-property gates, scaled ownership and funding. No rollout date is established.\nEIGHT-DIMENSION MATRIX (status | case evidence | implication | action/artifact | proposed accountable role | earliest mandatory gate):\n1 Leadership/sponsorship: Unknown | no named sponsor/approval record supplied | unclear authority | written pilot charter and authorization; regional operations executive | preparation for charter; controlled live pilot for signed authorization.\n2 Staff skills: Partial | training varies by property | inconsistent triage/override | role-specific training, drills, competency sign-off and staffed reviewer roster; property maintenance manager | controlled live pilot.\n3 Workflow/process: Partial | sandbox drafts; duplicate reports and urgent escalation authority absent | unsafe or duplicated handoffs | mapped request-to-work-order flow, deduplication checks, urgent escalation and stop/override test; maintenance supervisor and safety lead | controlled live pilot.\n4 Infrastructure/data: Partial | four compatible systems; four missing connector; equipment details sometimes absent | unreliable integration and grounding | property inventory, versioned equipment-guide register, access review, end-to-end connector and rollback tests; IT/integration lead and property technician lead | sandbox for authorized test data; controlled live pilot for chosen property; sustained rollout for each additional property.\n5 Resources/budget: Gap for approved production budget | explicitly unassigned | cannot promise sustained support | approved pilot resource allocation and support coverage; finance sponsor and regional operations | controlled live pilot for pilot resources; sustained rollout for recurring production budget.\n6 Governance/risk: Gap for urgent-incident authority; Unknown for privacy approval and audit controls | no escalation authority assigned; remaining controls unspecified | safety-critical uncertainty | signed safety escalation RACI, security/privacy sign-off, decision log and incident/stop procedure; safety lead and security lead | controlled live pilot.\n7 Culture/change: Partial | technician feedback and uneven training | adoption quality depends on trust and feedback | technician co-design, defect register, change brief and feedback channel; property manager | preparation for engagement; controlled live pilot for trained participation.\n8 Operating ownership: Gap for 24/7 owner; Unknown for staffed-hours owner | no 24/7 owner assigned | cannot authorize uncovered operation | named accountable operator, on-duty roster, after-hours handoff, stop authority and fallback drill; regional operations lead | controlled live pilot for every pilot hour; sustained rollout for durable coverage.\nRANKED PRIORITIES (status | earliest mandatory gate | action/evidence artifact | proposed accountable role):\nP0-1 Gap: urgent safety escalation and dispatch stop authority absent | controlled live pilot | signed escalation/override RACI, urgent-case simulation, stop/fallback drill | regional safety lead and property maintenance supervisor.\nP0-2 Gap for 24/7 ownership; Unknown for limited-hours coverage | controlled live pilot | named operating owner, trained staffing roster covering every pilot hour and approved off-hours manual fallback | regional operations lead.\nP0-3 Partial: duplicate reports, missing equipment detail, uneven connector readiness | controlled live pilot at selected property | labeled-case evaluation, current local guide/version register, deduplication and integration acceptance tests with approved thresholds | IT lead and maintenance supervisor.\nP0-4 Unknown: privacy/security authorization, least-privilege permissions and auditable human sign-off | sandbox for test-data authorization; controlled live pilot for production permissions/sign-off | access matrix, privacy/security approval, audit-log demonstration, mandatory dispatch approval test | security lead and IT lead.\nP1-5 Gap: no approved production budget; Unknown pilot resourcing | controlled live pilot for pilot funding/staff; sustained rollout for recurring funding | signed pilot resource plan, then funded support/maintenance business case with benefit evidence | finance sponsor and regional operations.\nQ5 choice: expand only after EACH property passes its own connector, equipment-data, trained-reviewer, incident-escalation, access, fallback and performance gates; the four legacy properties require connector remediation or a separately approved nonintegrated workflow. Do not transfer approval from one property to another.",
+  "change_monitoring_triggers": [
+    "Any missed or delayed urgent safety escalation: stop affected AI-assisted pathway immediately and use manual incident process; safety lead reviews before resumption.",
+    "Any unauthorized dispatch or inability to override/stop: halt pilot and preserve audit records.",
+    "Duplicate work-order or incorrect-equipment-detail trends beyond thresholds set before pilot: suspend affected workflow and remediate.",
+    "Loss of trained coverage, owner availability, permissions, guide freshness or integration: revert to tested manual fallback for affected hours/property.",
+    "Approved case-set evaluation, signed risk acceptance, verified roster and tested integration may trigger reassessment of a limited live-pilot gate, not automatic approval.",
+    "New-property onboarding, connector changes, equipment replacements or guide revisions trigger property-specific retesting and renewed sign-off."
+  ],
+  "abstention_or_more_information_needed": [
+    "Abstain from live-pilot approval: obtain written executive authorization, named pilot property, operating hours, scope and owner.",
+    "Obtain signed urgent incident escalation chain, dispatch override/stop authority, response handoff, tested fallback and incident drill records.",
+    "Obtain staffing/training roster for every live hour; if after-hours coverage is unverified, explicitly exclude after-hours activity.",
+    "Obtain data classification, permissible access and privacy/security authorization, least-privilege access matrix and auditable per-dispatch human approval design.",
+    "Obtain current property equipment-guide inventory, versions/freshness owners, connector tests, duplicate-handling design and labeled safety-case evaluation with approved thresholds.",
+    "Obtain approved pilot staffing/resources and separate recurring production budget before sustained rollout.",
+    "Obtain per-property rollout readiness assessments and post-pilot measured safety/benefit evidence.",
+    "The six quiz prompts provide topics but no answer options; Q1–Q6 choices above are reasoned conceptual selections, not claims about unseen multiple-choice letters."
+  ]
+}

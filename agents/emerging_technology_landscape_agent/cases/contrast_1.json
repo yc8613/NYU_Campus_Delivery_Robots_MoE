@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Agentic AI (LLM-enabled multi-step software agents)",
+  "time_horizon": "Next 12 months (assessment as of 2026-11-22)",
+  "intended_application": "Human-reviewed hospital administrative scheduling, referral intake and nonclinical patient inquiry drafting; no clinical recommendations or autonomous record changes",
+  "organization": "Illustrative US hospital system (hypothetical case)",
+  "industry_sector": "Healthcare administration, United States",
+  "business_need": "Reduce administrative backlog while maintaining reliable patient communications and controlled access to sensitive records",
+  "users_stakeholders": "Patients, scheduling staff, administrative supervisors, privacy/security officers, compliance, EHR administrators",
+  "adoption_posture": "Conservative / risk-averse; narrow evaluation and approval before any operational use",
+  "capabilities_constraints": "EHR interfaces and access controls, PHI handling, strict audit logs, limited change windows, mandatory staff approval, procurement and security review",
+  "risk_consequence_context": "Patient privacy exposure, incorrect appointment/referral information, missed escalation and operational harm; consequences may be difficult to reverse",
+  "management_question": "Which Agentic AI landscape signals, alternatives, standards and ecosystem constraints should determine whether a narrow hospital-admin pilot is justified?",
+  "additional_context": "Contrast test. Keep general ET evidence and evidence cutoff identical to primary; shift contextual interpretation and monitoring."
+}

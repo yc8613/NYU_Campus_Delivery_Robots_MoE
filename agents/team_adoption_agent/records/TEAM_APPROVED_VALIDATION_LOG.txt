@@ -1,0 +1,7 @@
+Approval source: user-reported unanimous Group 2 approval, 2026-11-09
+T01_v0_2_FRESHRUN.json: exit=0; VALIDATION PASSED
+T02_v0_2_FRESHRUN.json: exit=0; VALIDATION PASSED
+T03_v0_2_FRESHRUN.json: exit=0; VALIDATION PASSED
+T04_clarified_v0_2_FRESHRUN.json: exit=0; VALIDATION PASSED
+Frozen core: exit=0; FROZEN CORE INTACT
+Historical raw JSON files not modified.
