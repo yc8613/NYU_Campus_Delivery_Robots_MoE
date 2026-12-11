@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Generative AI (deployed text-generation and language-assistance systems)",
+  "industry_sector": "E-commerce retail",
+  "time_horizon": "Near 0–12 months; mid 12–36 months; long 36–60 months",
+  "additional_context": "COMMON TEST EVIDENCE POLICY: The cases intentionally provide no independently verified quantitative capability, market-reach, medical efficacy, or irreversibility evidence. Treat descriptive facts as hypothetical stipulations. Do not browse or invent sources during the matched comparison. General technology evidence is identical across all three cases. Preserve minority view: Potential Promethean is a contested hypothesis, not approved classification.",
+  "intended_application": "Draft customer-support responses for an online retailer; humans approve sensitive escalations",
+  "organization": "Fictional Harbor Retail",
+  "business_need": "Reduce routine response drafting time while preserving accurate refunds and consumer rights",
+  "users_stakeholders": "Support agents, customers, operations managers, privacy and compliance staff",
+  "adoption_posture": "Cautious supervised pilot, no autonomous refunds",
+  "capabilities_constraints": "Small support team; human review and logging available; no validated accuracy, ROI or reach statistics supplied",
+  "risk_consequence_context": "Misinformation, privacy leakage, wrong refund statements; reversible pilot",
+  "management_question": "What long-run significance classification is defensible, and what bounded support pilot, if any, follows?"
+}

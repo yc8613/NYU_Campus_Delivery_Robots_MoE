@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Agentic AI (autonomous tool-using workflow agents, not GenAI generally)",
+  "organization": "Illustrative US mid-sized organization (not a real named adopter)",
+  "adoption_posture": "Conservative, risk-managed",
+  "management_question": "What does diffusion evidence imply for timing and peer-position monitoring, without deciding adoption?",
+  "time_horizon": "6\u201312 months",
+  "additional_context": "Evidence cutoff 2026-11-02. No verified application-specific representative deployment denominators supplied. Previous team synthesis mentions McKinsey surveys but their original reports have not been independently verified in this test; treat as unverified contextual leads, not confirmed measurements.",
+  "intended_application": "Hospital administration: nonclinical appointment scheduling and administrative inquiries",
+  "industry_sector": "US hospital administration",
+  "business_need": "Understand spread of agentic workflows in administrative operations",
+  "users_stakeholders": "Schedulers, patients, administrators, privacy and IT staff",
+  "capabilities_constraints": "Scheduling/EHR interfaces, access controls, human review and privacy requirements",
+  "risk_consequence_context": "Scheduling errors, sensitive patient data exposure, delays and misrouting"
+}

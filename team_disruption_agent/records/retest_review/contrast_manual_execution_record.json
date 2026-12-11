@@ -1,0 +1,23 @@
+{
+  "case": "contrast",
+  "original_upload": "team_disruption_contrast_v0_1_response(3).json",
+  "response_filename": "team_disruption_contrast_v0_1_response.json",
+  "bytes": 40329,
+  "sha256": "b9582f58b76c71395240bac123ffa503151dbed763cfb69c6b8466c97a59c99b",
+  "json_syntax": "PASS",
+  "complete_supplied_schema_errors": [],
+  "canonical_exit": 0,
+  "metadata_match": true,
+  "status": "MANUAL_RETEST_REPORTED_OUTPUT_IMPORTED_VALIDATED",
+  "execution_independence": "User reports independent retest executions; not independently authenticated",
+  "actual_model": "unknown",
+  "settings": "unknown",
+  "actual_execution_timestamp": "unknown",
+  "conversation_url": "unknown",
+  "packet_sha256": "94a708e24193ef6bc6ec1a4e018f77acb620f8709a6813578f6a65256509cd3d",
+  "actual_packet_used": "not independently authenticated",
+  "source_access": "closed-packet condition requested; actual access not independently observed",
+  "import_timestamp_utc": "2026-10-15T04:36:24.559944+00:00",
+  "assessment_date_in_response": "2026-10-14 (scenario date, not execution timestamp)",
+  "formal_team_approval": "not documented"
+}

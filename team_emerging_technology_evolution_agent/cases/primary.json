@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Agentic AI: LLM-based agents with tool use and multi-step workflow orchestration (same technology scope in both cases).",
+  "intended_application": "Human-supervised travel booking assistance: gather traveler constraints, search permitted inventory, prepare options, and draft a booking; a human authorizes payment and final confirmation.",
+  "organization": "Hypothetical MetroTravel OTA (fictional; no claimed deployment)",
+  "industry_sector": "Online travel agency and travel services",
+  "business_need": "Reduce time spent assembling itineraries while preserving accurate price and reservation confirmation.",
+  "users_stakeholders": "Travelers, support agents, suppliers, fraud/compliance teams",
+  "adoption_posture": "Exploratory sandbox pilot, not production deployment",
+  "capabilities_constraints": "Assume read-only search tools and sandbox itinerary drafting; no demonstrated production transactions, commercial revenue, or reliable integration evidence.",
+  "risk_consequence_context": "Wrong availability, unauthorized bookings, payment exposure, personal data leakage, misleading confirmations.",
+  "management_question": "As of 2026-10-19, what historical evolution stage is supported for agentic AI generally, this specific workflow, and this hypothetical organization? What evidence is missing?",
+  "time_horizon": "Historical evidence through 2026-10-19; prospective planning horizon 12 months",
+  "additional_context": "COMMON TEST, FICTIONAL SCENARIO. Evidence packet E1-E5 is a bounded set of case assumptions, not independently verified public historical claims. E1: language models can generate candidate itinerary text (assumed). E2: a sandbox tool-calling prototype can query mock travel listings (assumed). E3: human review precedes any transaction (case design). E4: no verified end-to-end production deployment, customers, sales, profitability or outcome measures. E5: public launch claims from unrelated products cannot establish this workflow maturity. Do not invent 5–7 verified milestones: mark historical chronology as insufficient without outside sources. Preserve any supported vs unsupported distinctions."
+}
